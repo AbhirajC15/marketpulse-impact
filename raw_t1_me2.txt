@@ -1,0 +1,135 @@
+1|personal|anyone know a good sourdough starter recipe? mine has been sad for a week and smells like nail polish
+1|local|Our town's Christmas parade is moving to Saturday because of rain, so bring umbrellas and maybe a thermos of cocoa.
+1|personal|Honestly my cat ate a whole sock again and the vet bill is going to be ugly but she seems fine now lol
+1|local|City council approves new bike lanes on Maple Street, with painting expected to start after the holidays.
+1|personal|Just finished my first marathon in four hours and twelve minutes. Legs are gone but I feel like a champion.
+1|global|Heavy snowfall expected across the Alps this weekend, with ski resorts reporting excellent conditions for the holidays.
+1|personal|lost my wallet at the gym again, third time this year. Someone please tell me I'm not the only forgetful one
+1|local|The public library will extend its weekend hours through January and add a new section for board games and puzzles.
+1|personal|My sister finally got her driver's license on the fourth attempt. The whole family is taking her out for pizza tonight.
+1|global|Chess grandmaster wins the international open tournament in Reykjavik after a dramatic final round tiebreak.
+1|personal|Does anyone have tips for keeping houseplants alive in a dark apartment? Mine keep dropping leaves every morning.
+1|local|Local high school theatre group sold out all four performances of its winter musical, a record for the auditorium.
+1|personal|Took my grandmother's old recipe for lemon bars to the family potluck and nobody could stop eating them. Win.
+1|global|Pop singer announces a surprise acoustic album, with the first single streaming for free on all platforms this Friday.
+1|local|Water main repair on Elm Avenue will close the street for two days, so please use the detour past the community centre.
+1|personal|Thinking about switching careers into teaching at 35. Is it too late? Really nervous about giving up my salary.
+1|global|Weather forecast shows a mild and sunny week across most of southern Europe, with temperatures reaching 19 degrees.
+1|personal|Got a cracked phone screen again. Does anyone know a cheap repair shop that isn't a scam near the city centre?
+1|local|The annual pumpkin festival at the farm drew over 3,000 visitors this year, and organisers say the weather was perfect.
+1|global|Documentary about deep-sea creatures wins the audience award at the film festival, and its director thanks the volunteers.
+1|personal|My toddler has decided that every meal must be eaten with a fork shaped like a dinosaur. We are doomed.
+1|local|Neighbourhood cleanup day on Saturday, meet at the park at nine, gloves and bags will be provided by the volunteers.
+1|personal|Finally finished knitting a scarf for my brother after eight months. It's lopsided but he says he loves it.
+1|global|Football club announces a new kit design featuring a retro stripe, and fans on social media are split on the colour.
+1|personal|Anyone else find the first week back after the holidays brutal? I'm just trying to get through the emails.
+1|local|The farmers market will move indoors for the winter season, opening every Sunday from nine until two at the old warehouse.
+1|personal|Our dog learned to open the pantry door. I have no idea how to stop this and I am running out of snacks.
+1|global|Olympic gymnast announces retirement after a 12-year career, saying she wants more time with her family and her garden.
+1|personal|Spent my Saturday rearranging my bookshelf by colour. Took five hours. Would do it again.
+1|local|A new coffee shop called Pine & Ash has opened downtown, known for its cinnamon buns and quiet reading corner.
+1|global|Recipe for slow-cooked beef stew trends online after a food blogger's version racks up two million views this week.
+1|personal|My roommate keeps leaving dishes in the sink for days. How do I bring this up without starting a war?
+1|local|The school district announced that winter break will be extended by one day after the boiler at the middle school failed.
+1|global|Tennis star wins the doubles title alongside a close friend, celebrating with a dance on court in front of a packed stadium.
+1|personal|Watching the fireworks from my balcony with a cup of tea and my neighbour's dog. Best New Year's Eve in years.
+1|local|Parking garage on Fifth Street will reopen Monday after repainting the spaces and fixing two broken elevators.
+1|global|Forecasters warn of blustery winds and a few showers across northern Scotland, with the cold front clearing by Thursday.
+1|personal|Does anyone have a good podcast recommendation for long car rides? I have listened to everything in my library twice.
+1|local|Volunteer fire crew held an open day with a tour of the new engine and a pancake breakfast for local families.
+1|personal|My mum is convinced the microwave gives off waves that ruin the taste of soup. I have tried to explain but she is unmoved.
+1|global|New documentary series about migrating birds premieres on public television, with footage shot over five years in forty countries.
+1|personal|Started learning the violin at 40. The neighbours have asked me to please stop practising before 8 am.
+1|local|Local bakery wins regional award for its rye bread, and the owner says she will keep the recipe unchanged for another decade.
+1|global|Celebrity chef opens a new restaurant in a small seaside town, and locals say the fish tacos are worth the trip.
+1|personal|Trying to decide between two sofas. One is grey and one is green. My partner says grey. I think green is braver.
+1|local|Community choir invites new members to its spring concert rehearsals every Tuesday evening at the church hall.
+1|global|Rain delays the cricket final for two hours, but the match goes ahead and fans stay in the stands to the very end.
+1|personal|Mum sent me another 40 minute voice note about the neighbours' hedge. I love her but I think I need a holiday from her.
+1|local|The town's annual science fair attracted 150 student projects this year, with prizes for a solar oven and a plant-based plastic.
+1|global|Marathon runners in Tokyo are told to expect cool temperatures and light breezes for the weekend race.
+1|personal|I've started a bullet journal and already I'm three weeks behind. Pretty pages are not a productivity system, apparently.
+1|local|Lost cat found in the church car park. Ginger, friendly, answers to Biscuit. Please call the number on the poster.
+1|global|Museum opens a new exhibit of ancient pottery, with visitors able to see the restoration work through a glass wall.
+1|personal|Dinner at my in-laws went fine until the gravy was declared too thin for the third year running. Progress is slow.
+1|local|Township announces the winners of its holiday light display contest, with the best house featuring a flashing reindeer.
+1|global|Sports car enthusiasts gather in the desert for an annual rally, with classic models driven across 400 miles of dunes.
+1|personal|Nobody warned me that adopting a rescue greyhound would mean ten hours a day of sleeping on the couch. Worth it though.
+1|local|Traffic lights at the junction of Oak and Pine will be out of service overnight for maintenance, with police directing traffic.
+1|global|Film star's dog wins best in show at the national championships, and the owner posts a photo of the trophy with a grin.
+1|personal|Took a long bath, read a novel and fell asleep at nine. Thinking about making this my new weekly tradition.
+1|local|The bridal fair at the hotel ballroom will feature more than sixty vendors, from florists to caterers and dressmakers.
+1|global|Orchestra performs a new symphony inspired by the northern lights, and the composer receives a standing ovation in Oslo.
+1|personal|My kid's school play had three actors forget their lines and one kid who insisted on improvising a full song. Best show ever.
+1|local|Repair work on the community pool will delay opening by two weeks, and swim lessons will move to the leisure centre meanwhile.
+1|global|Cooking show host shares her grandmother's recipe for dumplings, and the video becomes the most-shared clip of the season.
+1|personal|Trying to walk ten thousand steps a day and I'm at day three. My step counter has never been so confident in me.
+1|local|Art gallery closes early on Sunday for a private wedding, and visitors are invited to come back on Monday for free.
+1|global|Scientists discover a new species of frog in a rainforest canopy, named after the local guide who spotted it first.
+1|personal|Does anyone know how to get paint smell out of a bedroom? We painted last week and the whole flat still smells of it.
+1|local|New playground opens at the riverside park with a zip line, sandpit and a swing set designed for children with disabilities.
+1|global|Music festival announces its lineup, with a reunion set from a band that hasn't played together in fifteen years.
+1|personal|I'm so bad at remembering birthdays. My friend's birthday was yesterday and I only sent a text at midnight. Terrible friend.
+1|local|Local swimming club celebrates its 60th anniversary with a gala and a reunion for former members across the region.
+1|global|Pastry chef in Paris wins a national title for a chocolate croissant with a glittering gold leaf finish, and the queue is already long.
+1|personal|My son has decided he is now a vegetarian and also a dinosaur expert. I am learning a lot about both this week.
+1|local|The historic mill will open to the public for guided tours every weekend during the holiday period, with hot chocolate provided.
+1|global|A famous poet's letters are auctioned for a modest sum at a small regional house, to the delight of local collectors.
+1|personal|Hosting my first dinner party tonight. The soup is burnt, the table is cluttered, and I've never felt more at home.
+1|local|Community garden needs volunteers to help plant bulbs before the first frost, with tools and gloves supplied at the gate.
+1|global|Choir in Edinburgh breaks a record for the largest Christmas carol singing event, with more than 2,000 voices in the hall.
+1|personal|I finally got around to cleaning out the garage and found my old school yearbook. Terrible haircut, great memories.
+1|local|Restaurant on Harbour Road has added a vegan menu and a children's corner, and early reviews are strong.
+1|global|Sculptor unveils a giant bronze horse at a seaside festival, and the statue draws visitors from across the country.
+1|personal|Does anyone have a recommendation for a reliable plumber? Our kitchen tap has started making a sound like a small animal.
+1|local|Village fete raises £4,800 for the local hospice, with the tombola and cake stall doing most of the heavy lifting.
+1|global|Literary prize shortlist announced, with two debut novelists among the six finalists and a sharp new voice from Nigeria.
+1|personal|My car's heater finally died on the coldest day of the year. I've been driving in a parka. Please send warm vibes.
+1|local|The city's free bus service will run extra routes on New Year's Eve for people heading to the fireworks in the park.
+1|global|Pet owners share photos of their cats in tiny Christmas hats, and the hashtag has been trending in four countries.
+1|personal|Anyone else obsessed with those cozy mystery novels? I just finished one set in a bakery and now I want to open a bakery.
+1|local|School bus route 14 will be rerouted for two weeks while the bridge on Mill Road is resurfaced, parents are asked to check the app.
+1|global|Ballet company announces a touring season across eight countries, with a new production of Swan Lake set in a snowy village.
+1|personal|My teenage daughter has decided she wants to be a marine biologist. We have already filled a bookshelf with whale books.
+1|local|Winter farmers market begins next week, with pumpkin soup, honey, and an extra stall for handmade candles and soap.
+1|global|Comedian sells out a three-night run at the London arena within an hour, and the show is being recorded for streaming later.
+1|personal|My landlord has finally fixed the boiler after four months. I've never been so grateful for warm water in my life.
+1|local|Local animal shelter hosts a pet adoption day on Saturday, with free microchipping and a bring-your-own-blanket drive.
+1|global|Wildlife photographer's shot of a wolf in the snow wins the international competition, and the picture is already on posters.
+1|personal|Dad took up pickleball and now talks about nothing else. He has a sweatband with his initials. I'm proud and terrified.
+1|local|The historical society's walking tour of the old quarter has been expanded to include the newly restored theatre.
+1|global|Choir director's viral video of a flash mob at a train station reaches ten million views, and the performers say they had no idea.
+1|personal|I've been trying to learn Spanish on an app for 200 days in a row. My streak is my favourite thing about my life right now.
+1|local|Town hall will host a free workshop on composting and recycling, with worm bins available to take home for a small deposit.
+1|global|Surfers gather off the coast of Portugal for a winter competition, with waves reaching six metres on Saturday morning.
+1|personal|Our holiday cards went out late again. Maybe next year we will be organised. Or maybe next year we'll do e-cards.
+1|local|Pottery studio is running beginner classes on Thursday nights, and the first kiln firing will be shown to students next week.
+1|global|Video game studio shows off a cozy farming game with a cat that follows players around, and fans say it is their new obsession.
+1|personal|I'm starting to think my houseplants have better social lives than I do. A fern just dropped a leaf on me as a greeting.
+1|local|Neighbourhood book club picks its first novel of the new year, a sweeping family saga set in a lighthouse town.
+1|global|Rugby fans gather in Cardiff for a homecoming parade, with the team's bus taking the long route through the city centre.
+1|personal|Spent the whole weekend at the flea market. Found a 1970s lamp, three chipped mugs and a cookbook from my childhood.
+1|local|Church choir hosts a candlelight concert on Sunday evening, and entry is free with donations accepted for the food bank.
+1|global|Holiday travellers face delays at the airport as heavy fog halts takeoffs for an hour, but flights resume by the afternoon.
+1|personal|Doing the dishes is my meditation now. I just stand there and let the hot water do the work. No one bothers me.
+1|local|Sports hall will close for floor repairs for three weeks, and basketball and volleyball clubs have been moved to the school gym.
+1|global|Animated film about a lost dragon tops the box office for a second weekend, and parents say their children can't stop talking about it.
+1|personal|Cooked a whole turkey for the first time and the middle was still pink. Dinner was rescued by a very large pizza.
+1|local|Summer camp registration opens on Monday for children aged 7 to 14, with scholarships available from the community fund.
+1|global|Fashion designer unveils a collection of coats made from recycled wool, and the show is praised for its warm and cozy palette.
+1|personal|I finally replaced the cracked tile in the bathroom myself. It took a weekend and four YouTube videos. Quite proud.
+1|local|Old cinema reopens after a renovation, showing classic films every Friday and Saturday with a vintage popcorn machine.
+1|global|Wine festival in Tuscany draws thousands of visitors for a week of tastings, folk music and grape-stomping competitions.
+1|personal|Does anyone else's cat sit in the exact spot where the sun hits the floor and refuse to move for three hours?
+1|local|Municipal swimming pool will host an open-water lesson for adults on Sunday, with wetsuits available to borrow for free.
+1|global|Tourists flock to a snowy mountain village known for its candlelit ski lodges, and the local bakery sold out of strudel by noon.
+1|personal|I always forget to water my plants until they look dramatically dead. Then they recover in a day. Plants are very forgiving.
+1|local|Bike repair cafe runs its monthly session at the community centre, and volunteers will fix brakes and gears for free.
+1|global|Retired sprinter opens a running academy for children in her home village, with free shoes for the first hundred students.
+1|personal|My partner and I agreed to a no-phone dinner rule. Two nights in and we've already discovered we have nothing to say.
+1|local|Local grocer starts a free delivery service for elderly residents on weekdays, with volunteers doing the rounds on bicycles.
+1|global|Sunrise photography contest winners announced, with a striking shot of fog over a lake in the Dolomites taking the top prize.
+1|personal|My grandad still insists on writing letters, so every Sunday I get two pages about the weather and a joke about the cat.
+1|local|Winter sports club is looking for coaches for its youth ski programme, with training provided and travel costs covered for volunteers.
+1|global|Ballet dancer goes viral after a surprise performance at a railway station in Kyiv, with commuters stopping to film the moment.
+1|personal|Made soup from scratch today and it was better than anything I have ever bought. I feel like a tiny domestic hero.

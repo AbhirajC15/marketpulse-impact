@@ -1,0 +1,200 @@
+1|local|Lincoln Park high school wins regional debate title after a 3-2 split decision in the final round.
+1|personal|my cat knocked over the whole plant shelf again this morning and i'm just sitting here with dirt everywhere 🙃
+1|local|Rain expected to clear by Thursday afternoon, with highs in the low 60s across the county.
+1|national|National parks announce free entry weekend for families next spring, with shuttle schedules to be posted later.
+1|personal|anyone have a good sourdough starter recipe that doesn't take 5 days? mine keeps going flat
+1|local|City council approves new bike lanes on Maple Avenue after a three-hour public comment session.
+1|personal|Took the kids to the aquarium and the octopus stole the show. Easily the best saturday we've had in months.
+1|local|Local farmers market returns this weekend with 40 vendors, live music, and a new kettle corn stand.
+1|national|Hockey league announces new schedule with an extra home game for the northern division starting in January.
+1|personal|Just finished my first 10k. Legs are wrecked but I'm weirdly proud of myself 🏃
+1|local|Middle school band to perform holiday concert in the gym on December 19 with free admission for families.
+1|personal|My dog learned to open the pantry door. We have no food security anymore lol
+1|national|Weather service warns of thick fog along coastal highways during the morning commute through Friday.
+1|local|Library extends weekend hours for finals week and adds a quiet study room on the second floor.
+1|personal|went to a new ramen place downtown, broth was incredible, the egg was perfect, would go back tomorrow
+1|national|Actor announces engagement at film festival gala, fans flood social media with congratulations.
+1|local|Youth soccer league hosts a pancake breakfast fundraiser Sunday morning at the fire hall.
+1|personal|Does anyone know how to get tomato stains out of a white t shirt? Already tried lemon juice and sun.
+1|local|Neighborhood cleanup day draws 120 volunteers who collected more than 800 pounds of litter from the creek.
+1|national|Snowfall totals in the mountain towns reached 30 inches, and ski resorts report their best opening week in a decade.
+1|personal|kid's science fair project is a volcano that erupted all over the kitchen ceiling. cleaning up vinegar since 6pm
+1|local|Elementary school will host a book swap Friday after school with donations accepted at the front office.
+1|national|Marathon organizers say this year's race will use a new course through the old lakefront district.
+1|personal|Weekend trip to the lake was perfect. Sunburned and happy, already planning the next one 🌞
+1|local|Community theater cast announces auditions for spring musical, with open call Tuesday at the old town hall.
+1|personal|Anyone else's houseplants suddenly dying all at once? Going to lose my whole fern collection at this rate
+1|national|National weather agency issues heat advisory for the southern states with temperatures forecast near 100 degrees.
+1|local|Local bakery sells out of its pumpkin loaves by 10 a.m. and owners promise more batches next weekend.
+1|personal|Watched the whole season finale in one night. Not proud of it. Totally worth it though.
+1|local|Town announces road closures for the annual Halloween parade, with detours posted at the library and the post office.
+1|personal|We started a family game night and my grandma beat everyone at Scrabble again. Respect.
+1|national|Music festival lineup drops with three headline acts and a surprise reunion set for the closing night.
+1|local|Volunteers plant 500 tree seedlings along the river trail as part of the spring restoration project.
+1|personal|Finally paid off my credit card this month. Feels like I can breathe again, even if the balance was tiny.
+1|personal|Our family budget spreadsheet says we can afford a new couch, so the argument is now about color.
+1|personal|Got my first paycheck from the summer job, spent most of it on tacos and a used bike. No regrets.
+1|personal|Trying to save $200 a month for a vacation but the grocery bill keeps eating it. Anyone have tips?
+1|personal|Garage sale raised $340 this weekend. Mostly sold old records and my ex's exercise bike lol.
+1|personal|My roommate and I split the internet bill 50/50 and it's still somehow complicated every month.
+1|personal|Started using a jar system for cash envelopes: groceries, gas, fun money. It actually works!
+1|personal|Birthday money from grandma went straight into a new pair of running shoes. Pretty happy with that.
+1|personal|Looking for cheap meal prep ideas for a college student on a tight weekly food budget.
+1|personal|Finally got my tax refund and bought a used kayak. Lake season here I come.
+1|personal|Sold my old guitar on a local forum to pay for a plane ticket home. Bittersweet deal.
+1|personal|Saved up enough for the down payment on the bike I want. Only took a year of skipping takeout.
+1|personal|Our kid wants to start a lemonade stand to earn pocket money. Teaching her about change making today.
+1|personal|Coupon binder is paying off. Saved 40 bucks at the pharmacy and the cashier was impressed.
+1|personal|Do you guys pay for a gym or just run outside? I'm trying to cut subscriptions and this one's next.
+1|personal|My first apartment deposit came back in full. Landlord was surprisingly fair, big relief.
+1|personal|Paid my cousin back for the concert tickets today. Now we can finally stop texting about it.
+1|personal|Looking for a cheap sewing machine for beginners. Budget is about 80 dollars, anyone have a recommendation?
+1|personal|Hit my goal of cooking dinner at home five nights a week. The wallet is thanking me already.
+1|personal|Trying to decide between a used car with 90k miles or a newer one with more payments. Help a friend out.
+1|local|Pumpkin festival drew about 15,000 visitors this weekend, organizers said, with parking shuttles running every 20 minutes from the high school lot. The chili cook-off was won by a retired firefighter for the third year in a row.
+1|national|A national cooking competition returned to television this week, with contestants asked to build a three-course dinner from a mystery basket of root vegetables and canned fish.
+1|personal|ok so my mom's lasagna recipe has a secret ingredient and she refuses to tell me. I tried ricotta and mozzarella both and it's still not right 😤
+1|local|Police say a missing golden retriever named Biscuit was found safe in a neighbor's garage after three days, and the family thanks everyone who shared the flyers.
+1|national|Winter storm shuts several highways in the north, forcing school closures and cancellations of youth basketball tournaments across the region.
+1|personal|Took my toddler to the petting zoo and she tried to feed a goat her whole sandwich. The goat won.
+1|local|Shelter reports it has adopted out 60 cats and dogs during its holiday event, and asks residents to consider fostering over the break.
+1|national|Former tennis star returns to coaching a youth academy in the southwest, saying she wants to help the next generation find their backhand.
+1|personal|Who else is sad that the bakery down the street closed for renovations? Their cinnamon rolls were the highlight of my week.
+1|local|Regional high school soccer team advances to the state semifinals after a penalty shootout win on a rainy Thursday night.
+1|national|Traffic on the national highway was backed up for six miles after a jackknifed trailer, but both lanes reopened by early afternoon.
+1|personal|Finally finished the 1000 piece puzzle of the Scottish lighthouse. Took three weekends and two missing pieces. Pure joy.
+1|local|Local hospital opens a new pediatric playroom with donated murals painted by students from the art academy across the river.
+1|personal|Hot take: pineapple belongs on pizza and I will die on this hill with my dad every family dinner 🍍
+1|national|Olympic gymnast announces she will retire after the season, thanking coaches and her hometown for supporting her career.
+1|local|Library's summer reading program signed up 2,300 kids this year, the highest enrollment in the system's history.
+1|personal|Our backyard chickens started laying again and I now have eleven eggs a day. Anyone want some eggs?
+1|national|Cherry blossom season arrives early in the capital, and park officials urge visitors to use the shuttle buses to avoid crowds.
+1|local|Neighborhood association plans a block party with a bounce house, a taco truck, and a dunk tank for the mayor.
+1|personal|Week three of learning the violin and my neighbors have started closing their windows. Progress is progress.
+1|national|Coastal town celebrates annual lobster festival with record turnout, organizers say, thanks to a sunny forecast and a new food truck row.
+1|local|Traffic signal at the corner of Fifth and Oak will be replaced next week, with flashing red lights in use during daytime hours.
+1|personal|Two-year-old finally said her first full sentence and it was "more snacks please." Bilingual toddler in the making I guess.
+1|national|Fireworks show over the bay will go on as planned despite the forecast of light showers, the event coordinator confirmed Monday.
+1|local|Art museum unveils a new exhibit of ceramic teapots from six countries, opening Saturday with free tea tastings in the courtyard.
+1|personal|Took the train to visit my sister and the snack cart was the real highlight. Overpriced croissants and a view of the lake. Perfect.
+1|national|Celebrity chef launches a cookbook featuring recipes from his childhood home, with proceeds going to a local food bank.
+1|local|Middle school robotics team builds a robot that can sort recycling and takes home the regional award for creativity.
+1|personal|Anyone else get weirdly emotional watching the dog adoption videos? I've been crying at my desk for twenty minutes.
+1|local|Fire department reminds residents to check smoke detector batteries before the holidays and offers free replacements at the main station.
+1|national|Music awards show host confirms the ceremony will move to the outdoor stadium for the first time, with performers still being announced.
+1|personal|Moving day tomorrow. Eleven boxes labeled misc and I have no idea what's in half of them. Send coffee.
+1|local|Parks department reopens the community pool after repairs, with extended swim lessons for beginners on weekday mornings.
+1|national|Local chess club hosts a national-level tournament this month, with grandmasters visiting schools to run free demo games.
+1|personal|My grandpa taught me to fish when I was five and today I finally caught something bigger than my hand. Thanks grandpa 🐟
+1|local|County fair opens Friday with a livestock parade, a demolition derby, and a pie contest that has caused two family feuds.
+1|national|Sports broadcaster announces retirement after 35 years of calling football games, with a farewell special set for January.
+1|personal|Tried to bake my first birthday cake from scratch and the middle sank so badly we're calling it a crater cake 🎂
+1|local|Ferry service to the island will add two extra trips on weekends during the summer tourist season, the port authority said.
+1|national|Public broadcaster announces a new nature documentary series on the migration of whales, filmed over four years in the Pacific.
+1|personal|Just adopted a rescue cat who hides under the bed all day but comes out for tuna at night. Slowly winning her over.
+1|local|Wildlife rescue center takes in an injured owl found behind a grocery store and expects a full recovery within two weeks.
+1|personal|Watching the kids build a fort out of couch cushions for the third day in a row. Hard to argue with that kind of commitment.
+1|national|Tourism board says the hiking trails in the north reopened after spring washouts, with new signs and a map app.
+1|local|Students at the agricultural high school grow a record pumpkin that weighs 412 pounds and wins a county prize.
+1|personal|Who makes the best breakfast burrito in town? Serious question, I need a new spot this weekend 🌯
+1|global|Global marathon of the world's cities raises money for children's hospitals, with runners from 40 countries joining online this year.
+2|company|Regional grocery chain reports in-line quarterly results, same-store sales up 2.1 percent and store openings on track for next year.
+2|company|Small-cap biotech announces enrollment completion for a Phase 1 trial with 48 volunteers, no change to guidance.
+2|local|Family-owned hardware store on Elm Street closes after 60 years, citing rising rent and a slow holiday season.
+2|company|Mid-size packaging firm launches a recyclable tray line for regional food processors, shares flat in early trading.
+2|local|Local bakery says it may raise bread prices by 10 cents after its flour supplier raised costs for the second time this quarter.
+2|local|Auto parts supplier in the valley says a fire at its single warehouse has delayed deliveries to three area repair shops for two weeks.
+2|company|Software company releases a minor update to its scheduling app, adding dark mode and two new calendar integrations.
+2|national|Retail sales for the month rose 0.3 percent, in line with economists' forecasts, with no major revisions to earlier figures.
+2|local|Regional airport reports passenger numbers up 4 percent this quarter, with two new seasonal routes to coastal cities.
+2|company|Coffee roaster opens its third location in the suburbs, with plans to hire 20 staff and source beans from a single co-op.
+2|company|Restaurant group announces it will close two underperforming locations in the state, affecting about 90 jobs, according to a filing.
+2|personal|My local bagel shop said their salmon supplier cut the order again so no lox until spring. Heartbroken honestly 🥯
+2|local|County approves a $3 million repair contract for a bridge on the rural route, with work expected to start in March.
+2|company|Small-cap trucking company misses its quarterly estimate by two cents a share and keeps its full-year outlook unchanged.
+2|national|Housing starts edged up 1.1 percent last month, close to the consensus forecast, while building permits were little changed.
+2|local|Manufacturer in the industrial park reports that a shortage of steel tubing could slow production for a few weeks, the plant manager said.
+2|company|Clothing brand unveils its spring collection with a new line of recycled denim jackets priced between 80 and 120 dollars.
+2|company|Specialty chocolate maker reports a 6 percent rise in revenue and says it is expanding distribution to 40 new grocery stores.
+2|local|Regional dairy cooperative warns that a drought in the northern counties will cut milk supply to local processors by about 5 percent.
+2|company|Medical device company receives FDA clearance for a smaller version of its glucose monitor, with launch planned for the second quarter.
+2|national|Consumer confidence index held steady this month, in line with economists' expectations, with households split on the job outlook.
+2|local|A small furniture maker in town says the lumber shortage has pushed back custom orders by six weeks, and customers are getting frustrated.
+2|company|Online pet food retailer announces a loyalty program and says its first-time subscriber count doubled over the past year.
+2|company|Regional utility adds 15 new employees to its customer service team to handle higher call volumes after a hurricane season.
+2|local|Port authority reports cargo volume for the month was down slightly, with the drop mostly from a single shipping line rerouting its ships.
+2|company|Tech startup raises a $12 million Series A round led by a regional fund, and says it will use the money to hire engineers.
+2|local|Dock workers at the river terminal vote to extend their contract by two years, with pay raises of 2.5 percent each year.
+2|national|Trade balance narrowed slightly last month as exports of machinery rose, data from the statistics office showed Tuesday.
+2|company|Toy company launches a plush dinosaur line for the holidays, with shipments going to 1,200 stores across the country.
+2|company|Small pharmacy chain says its distribution center will move to a new location next spring, and a few jobs will shift across town.
+2|personal|my favorite diner switched to a new cooking oil supplier and the fries taste weird now. anyone else notice? 😕
+2|local|Cement plant in the county reports a planned maintenance shutdown that will last ten days and reduce output for local builders.
+2|company|Organic juice company reports its bottles are now stocked in 300 grocery chains and says its margins improved slightly.
+2|national|Industrial production rose 0.2 percent last month, matching economists' estimates, with factory output mixed across sectors.
+2|company|Consumer electronics accessory maker announces a new charging cable line and says it expects holiday demand to match last year.
+2|local|Local brewery pauses weekend tours after its aluminum can supplier missed two shipments, forcing a switch to glass bottles.
+2|company|Specialty retailer names a new chief merchandising officer from within the company, according to a short statement Monday.
+2|company|Small-cap semiconductor equipment maker says it has completed a minor acquisition of a testing firm for 18 million dollars.
+2|local|Farm co-op says the frost last week damaged about 10 percent of the apple crop, which could raise prices at local stands a little.
+2|company|Regional bank announces a new mobile app feature for check deposits, rolling out to customers next week.
+2|national|Unemployment claims came in near forecast this week, with little change from the prior report, the labor department said.
+2|company|Frozen food brand reports strong sales of its breakfast burritos and adds two flavors to its summer lineup.
+2|local|School district cuts a planned field trip budget by 8 percent, citing an unexpected drop in state aid for the year.
+2|company|Commercial laundry chain says it will close one location in the suburbs after its lease expired, moving customers to two nearby stores.
+2|company|Car rental company says demand in the regional airports is steady, with fleet utilization near last year's levels.
+2|local|Local radio station changes its morning show host after eight years, with the new host starting Monday.
+2|company|Small craft distillery wins a state award and says it will expand its tasting room and hire two new bartenders.
+2|national|Factory orders for durable goods rose 0.4 percent, close to forecasts, and the previous month was revised slightly lower.
+2|company|Packaging supplier warns that a fire at its plant in the state could cause short delays for two regional food makers.
+2|local|Regional hospital announces it will close its outpatient imaging clinic in the east district, moving services to the main campus.
+2|company|Pet food brand relaunches its kibble with a new recipe and says it expects steady sales in the first half.
+2|company|Mid-size trucking fleet orders 40 new electric vans to replace older diesel models over the next two years.
+2|local|Town hall passes a budget with a small increase in trash collection fees, which will add about 12 dollars a year per household.
+2|company|Software firm reports a small beat on quarterly revenue and says customer churn held steady at 2 percent.
+2|personal|My landlord wants to raise rent by 40 bucks next month and the bakery I work at just lost their flour supplier. Not a great week.
+2|company|Boutique hotel chain opens a new property in the mountains and says bookings for the winter season are ahead of last year.
+2|local|Local transit agency adds two bus routes to serve the new hospital, funded by an existing grant from the state.
+2|company|Vitamin supplement brand says a recall of one batch affected only 2,000 bottles sold at regional drugstores, and it has issued a refund notice.
+2|national|Import prices rose slightly last month, with fuel costs flat, data showed, leaving economists largely unsurprised.
+2|company|Meal kit company says it is trimming its menu to four weekly recipes to simplify operations, with no change to delivery fees.
+2|company|Local paint manufacturer reports a delay in a shipment of pigment from overseas, pushing some orders back by about ten days.
+2|company|Small-cap retailer reports fourth-quarter comparable sales of 1 percent and says inventory levels are in line with plan.
+2|local|City library reports its e-book lending hit a record high this year, with more than 90,000 digital checkouts recorded.
+2|company|Flooring company acquires a small installer in the south for undisclosed terms, the company said in a brief release.
+2|company|Coffee chain confirms a regional price adjustment of 25 cents on large drinks in the northeast, effective next Monday.
+2|national|Retail inventories rose modestly last month, in line with the consensus, and wholesale sales were flat.
+2|local|Landscaping company in the county says a shortage of mulch and fertilizer has delayed spring jobs for about 30 clients.
+2|company|Regional airline adds two weekly flights to a coastal destination, with fares starting at 89 dollars one way.
+2|company|Electric scooter maker unveils a new model with a slightly longer battery life and says sales in its home city are up 8 percent.
+2|global|Shipping rates on major container routes eased slightly this week, according to a freight index, with no change to schedules.
+2|local|Brick factory in the river town cuts one shift after a shortage of clay from its usual quarry, affecting about 25 workers.
+2|company|Plumbing supply distributor reports a small drop in orders from contractors and says it will keep its dividend unchanged.
+2|local|Grain elevator in the valley reports that a rail delay is holding up corn shipments for about a week, the manager said.
+2|company|Video game studio releases a patch for its racing title and says a small bug fix will ship alongside it next Tuesday.
+2|national|Home sales slipped 0.5 percent in the latest report, roughly in line with forecasts, with median prices little changed.
+2|personal|Our family ice cream shop lost its milk supplier for two weeks, so we're doing sorbet only. Please be patient with us 🍦
+2|company|Regional soft drink bottler says a recall of one flavor will cost about 1 million dollars, covered by insurance.
+2|local|Hospital cafeteria switches to a new produce vendor after the old one missed deliveries, staff say menu options are limited this week.
+2|company|Online furniture seller opens a showroom in the city and says foot traffic in its first week beat internal forecasts.
+2|national|Services sector activity expanded slightly last month, the survey showed, in line with economists' estimates.
+2|local|Warehouse fire at a regional packaging depot delays shipments of bottled water to schools across the district for several days.
+2|company|Specialty bakery chain names a new head of operations and says it plans to open five locations next year.
+2|company|Bike components maker reports a 3 percent decline in unit sales but says the decline was expected given the seasonal slowdown.
+2|local|City water district approves a small rate increase to cover a repair to an aging pump station, adding about 3 dollars to the monthly bill.
+2|company|Rural telecom provider expands fiber to 12 more towns and says it will add roughly 80 new install crew positions.
+2|national|Small business optimism index rose slightly last month, close to the forecast, with owners citing steady sales.
+2|company|Outdoor gear retailer closes one of its smaller stores in the north after lease talks failed, with staff offered transfers.
+2|local|Local sawmill says a lumber supplier has delayed a delivery of hardwood, forcing it to pause two production lines for a week.
+2|company|Medium-size software vendor announces a partnership with a regional bank to offer its accounting tool to small firms.
+2|company|Snack food maker raises its quarterly dividend by a penny a share and reports sales in line with expectations.
+2|local|Farm equipment dealer reports that tariffs on imported parts have raised costs slightly, passed on to local buyers this spring.
+2|company|Local newspaper publisher sells its printing plant to a regional competitor and will move printing to a partner facility.
+2|national|Wholesale inventories and sales both held steady last month, data showed, with no surprises from the previous release.
+2|company|Dental supply company says demand for its equipment rose modestly and it expects steady orders through the holidays.
+2|local|Electric utility co-op reports storm damage to two substations, restoring service to most of the county within a day.
+2|company|Apparel retailer says it will cut about 60 corporate roles in its regional headquarters as part of a cost review.
+2|company|Small airline cancels a route between two cities due to low passenger numbers, with the last flight scheduled for March.
+2|personal|My side hustle selling candles is slowing down because the wax supplier raised prices again. Looking for a new one 🕯️
+2|company|Mid-cap logistics company reports first-quarter revenue of 1.2 billion dollars, in line with estimates, and reaffirms full-year guidance.
+2|local|Regional grocery co-op reports that a bread delivery shortage has cut its breakfast baking to half, with bakery counters limited for now.

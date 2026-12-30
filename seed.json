@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Local dog wins best-in-show at the county fair again, neighbours say",
+  "score": 11,
+  "tier": 1,
+  "confidence": 99.4
+ },
+ {
+  "text": "Neighbourhood bake sale raised $340 for the library roof fund",
+  "score": 22,
+  "tier": 2,
+  "confidence": 58.6
+ },
+ {
+  "text": "Regional airline cuts 4% of flights on the Denver route after weak bookings",
+  "score": 49,
+  "tier": 3,
+  "confidence": 77.5
+ },
+ {
+  "text": "Nvidia shares tumble 9% after guidance misses and China export ban widens",
+  "score": 66,
+  "tier": 4,
+  "confidence": 75.6
+ },
+ {
+  "text": "Central bank emergency rate hike of 150 basis points triggers global sell-off",
+  "score": 71,
+  "tier": 4,
+  "confidence": 96.1
+ }
+]

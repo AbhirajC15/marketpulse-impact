@@ -1,0 +1,175 @@
+3|company|Regional grocer Harwell Foods misses third-quarter profit estimates by 11% as fresh-produce shrink climbs, and the chain trims its full-year margin outlook.
+3|national|Japan's Ministry of Economy says October industrial output rose 1.9%, well above the 0.6% consensus, though analysts call the jump partly a one-off.
+3|company|Brazilian miner Serra Verde agrees to buy a copper royalty portfolio from a Canadian fund for $2.4 billion in cash and shares.
+3|local|Port of Savannah authority approves a $310 million terminal expansion, with construction expected to start in the second quarter next year.
+3|global|Container freight rates on the Asia-Europe lane fall 18% week on week as carriers add capacity ahead of the Lunar New Year lull.
+3|company|Discount airline Velora cancels 240 flights over two days after a crew scheduling failure, and the carrier expects a $60 million hit to fourth-quarter earnings.
+3|national|Turkey's finance ministry says it will raise the minimum wage by 27% from January, larger than the 20% the government floated in September.
+3|company|Generic drugmaker Corvain Pharma receives an FDA warning letter tied to its Indian plant, and analysts say the import ban could cut US sales by roughly 9%.
+3|local|Ohio county commissioners vote to reject a proposed $1.2 billion data center tax abatement after residents packed the hearing.
+3|company|Electric truck maker Ardent Motors recalls 38,000 vehicles over a battery cooling defect, with the cost estimated at $140 million.
+3|global|OPEC+ sources say the group is likely to keep output targets unchanged at its next meeting, which markets already largely expected.
+3|company|Telecom operator Nordlink raises its dividend 6% and reports subscriber additions above forecasts, but guides to lower mobile average revenue per user.
+3|national|Mexico's statistics agency reports unemployment at 2.9% in November, slightly below the 3.1% forecast, with formal job creation at a three-year high.
+3|company|Canned food maker Pemberton Foods says a cocoa cost squeeze will push its gross margin down 300 basis points this year, and shares fall 7% in early trade.
+3|local|Chicago transit board approves a 4% fare increase effective March, closing a $95 million budget gap for the year.
+3|company|Midwest utility Great Plains Electric proposes a $3.8 billion transmission upgrade plan, which regulators will review through next summer.
+3|global|Shipping insurers across Europe raise war-risk premiums on Red Sea transits by 25% after a fresh attack on a bulk carrier.
+3|company|Retailer Brightline Stores names a new chief executive after its founder steps down, and the company reaffirms its guidance for fiscal 2027.
+3|national|South Korea's central bank holds its base rate at 3.00% as widely expected, with the governor signalling cuts remain unlikely before spring.
+3|company|Japanese auto supplier Tessen Motors cuts 1,200 jobs at two plants in Aichi prefecture, citing weaker demand from European automakers.
+3|company|Miner Andean Silverline reports a 14% drop in gold output for the quarter, blaming lower grades at its Peruvian mine, but keeps its annual targets.
+3|local|Port of Rotterdam dockworkers announce a 48-hour strike over pension terms starting Monday, the second walkout this quarter.
+3|global|The IMF says global growth will come in near 3.1% next year, slightly below its October forecast, in a report that mostly repeats earlier warnings.
+3|company|Airline group Meridian Air agrees to sell its regional unit to a private equity firm for $1.6 billion, subject to antitrust review.
+3|national|Canada's finance department confirms a C$4 billion bond issue for next quarter, in line with the schedule published in the spring.
+3|company|Spanish utility Ibervolt agrees to buy a 1.1 GW solar portfolio in Chile from a developer for €980 million, adding to its renewables pipeline.
+3|company|Biotech Kestrel Therapeutics delays a late-stage readout for its obesity drug to the first half, sending shares down 22% in premarket trade.
+3|local|Detroit school district announces it will close four schools in June, affecting roughly 1,100 students and about 140 staff.
+3|global|Freight brokers report spot truckload rates up 6% across North America as a winter storm disrupts lanes from Texas to Ohio.
+3|company|Snack maker Olvera Brands reports a voluntary recall of 2.3 million bags of chips over a labelling error, with a cost of about $22 million.
+3|national|Australia's bureau of statistics says the December consumer price index rose 3.4% from a year earlier, a touch above the 3.3% forecast.
+3|company|Video game publisher Pixelforge cancels one unannounced title and writes down $310 million, the company says in a filing late Tuesday.
+3|company|Logistics firm Tranquil Freight agrees to a $4.7 billion take-private by a Singapore fund, with a premium of 31% to the last close.
+3|national|Germany's federal cartel office opens a formal probe into fuel price coordination at three regional refiners after a complaint from consumer groups.
+3|local|Houston's city council narrowly approves a $540 million bond package for flood control, with a vote scheduled for the spring ballot.
+3|company|Chilean lithium producer Altoandes says a delay in its Atacama expansion will cut 2027 output by 12%, and shares drop 9%.
+3|global|Central banks in Southeast Asia coordinate limited currency intervention after a sharp slide in regional currencies against the dollar this week.
+3|company|Department store chain Halden & Rowe reports same-store sales down 4.5% for the holiday quarter and announces closures of nine locations.
+3|national|Indonesia's government confirms a planned nickel export tax of 5% beginning in April, a measure miners had flagged for months.
+3|company|Cruise operator Seaharbor lowers its annual profit forecast by $180 million as fuel and port fee costs rise faster than bookings.
+3|local|Montana state regulators approve a rate increase of 8% for the state's largest electric cooperative, effective January 1.
+3|company|Packaging group Varnell Industries agrees to buy a rival plastics maker for $3.2 billion in cash, creating the second-largest player in North America.
+3|national|Brazil's central bank minutes show policymakers discussed a possible 25 basis point cut in March, a move already priced by most traders.
+3|company|Tobacco company Kessler Group loses a $900 million jury verdict in a state court, and the company says it will appeal the decision.
+3|global|Wheat futures rise 2% after weather concerns in the Black Sea region, though traders see limited lasting impact on global supplies.
+3|company|Pharma major Heraklion Bio raises full-year revenue guidance by $1.1 billion after a strong run for its diabetes franchise.
+3|local|Hamilton municipal workers vote to authorise a strike, with talks set to resume next week and transit service at risk.
+3|national|Egypt's statistics office reports urban inflation slowed to 11.2% in November, marginally above what analysts expected.
+3|company|Steelmaker Varga Metals warns of a $450 million charge after a blast furnace outage at its Ohio works, and shares fall 6% in Frankfurt.
+3|company|Lumio Commerce says chief executive Dana Reyes will step down after a board review of its logistics spending, and it withdraws its margin target.
+3|global|Ship owners say a fresh cyber attack hit port systems in three Mediterranean hubs, causing two days of delays for container vessels.
+3|company|Electric car start-up Quanta Drive reports a 19% quarterly delivery drop and lays off 600 staff at its Nevada plant.
+3|national|Argentina's statistics agency confirms monthly inflation of 2.6%, slightly below the 2.8% that traders had priced into peso contracts.
+3|company|Insurer Covenant Mutual swings to a $720 million loss after reserving for hurricane claims in the Gulf, the company said in a regulatory filing.
+3|local|Los Angeles county health board approves a plan to restrict new fast-food openings in two districts, a move expected to draw a court challenge.
+3|company|Hotel group Solenne Resorts agrees to sell a portfolio of 14 European properties to a Gulf sovereign fund for €1.8 billion.
+3|national|Thailand's cabinet approves a 10 billion baht tourism stimulus package for the first quarter, after weaker than expected arrivals from China.
+3|company|Coffee roaster Bellweather Foods says green bean costs will push its margin down by 150 basis points, and it will raise prices in March.
+3|global|Gold futures climb to a two-week high as traders reassess the path of US rates after a weaker-than-expected payrolls report.
+3|company|Shipping line Aurelia Maritime orders 12 dual-fuel container ships from a Korean yard in a $2.1 billion contract.
+3|local|Florida county school board votes to delay a $400 million capital project after a sharp rise in construction bids.
+3|company|Chemicals group Hartwell Polymers warns of a $260 million impairment at its European plants, citing energy costs and weak demand.
+3|national|New Zealand's dairy export prices fall 5% at the latest auction, a larger drop than the 2% the market had projected.
+3|company|Retailer Vantora Apparel prices a $1.3 billion high-yield bond to refinance debt maturing in 2028, with demand about three times the offering.
+3|global|Ratings agency Fitchmark flags rising refinancing risk for emerging-market airlines, citing higher jet fuel costs and tighter bank lending.
+3|company|Automaker Karsen Motors pauses production at its Mexican plant for two weeks after a parts shortage linked to a supplier fire.
+3|national|France's energy regulator sets the regulated electricity tariff 4.5% lower from February, a reduction suppliers had anticipated.
+3|company|Telecom tower operator Radian Towers agrees to acquire a rival portfolio for $6.3 billion, creating the largest independent tower group in Latin America.
+3|company|Food distributor Sunbelt Provisions cuts its outlook after losing a major restaurant chain contract worth about $180 million a year.
+3|local|Minneapolis transit agency reports ridership fell 9% year over year in the fall, prompting a review of route cuts for the spring schedule.
+3|global|Diplomats say the latest round of tariff talks between the US and EU has stalled, with the next deadline set for the end of January.
+3|company|Gold miner Northfield Mining reports first-quarter output 8% above guidance and raises its dividend, and shares rise 5% in Toronto.
+3|national|India's government approves a ₹1,200 crore scheme to support rare earth magnet production, a step domestic miners had long anticipated.
+3|company|Drugmaker Lysander Health recalls one lot of an antibiotic after particulate matter was found, with a cost estimated at $35 million.
+3|company|Airline Pacifica Air orders 30 narrow-body jets from a European manufacturer, a $3.6 billion deal the carrier says will be financed through leases.
+3|local|Pennsylvania county auditors find $18 million in uncollected property taxes and recommend a new collection system by mid-year.
+3|national|Canada's housing agency reports housing starts of 265,000 in November, well above the 230,000 forecast and the strongest pace in two years.
+3|company|Cloud software firm Ferrum Systems says its chief financial officer will leave, and the company withdraws its fiscal 2027 margin target.
+3|global|Oil tanker rates surge 40% after sanctions on several shadow-fleet vessels, shipping brokers say, with more designations expected.
+3|company|Defense contractor Stratos Aerospace wins a $2.9 billion US Army helicopter contract, the company said in a release on Monday.
+3|national|Chile's copper output rose 7% in the third quarter, the mining ministry says, a figure that came in ahead of market expectations.
+3|company|Snack food maker Brinkwell agrees to buy a plant-based protein brand for $850 million, its largest acquisition in a decade.
+3|local|Seattle port commission votes to halt a $220 million cargo terminal plan after environmental groups win a court injunction.
+3|company|Grocer Caldera Markets reports identical-store sales up 3.2% and lifts its annual outlook, and shares rise 8% before the bell.
+3|national|Poland's central bank governor says a rate cut in March is possible but not guaranteed, in remarks that moved the zloty.
+3|company|Biotech Solace Genomics receives a $1.4 billion upfront payment from a pharma partner for rights to an oncology candidate.
+3|global|Tanker traffic through the Strait of Hormuz falls by a third this week after insurers pull back coverage, shipping data show.
+3|company|Mining services firm Brenner Drill cuts 800 jobs in Western Australia as a copper project is shelved, the company said Friday.
+3|local|Kentucky state utility regulators reject a proposed coal plant retirement delay, a decision that will affect local ratepayers from next year.
+3|national|Netherlands' statistics office says home prices rose 6.1% in the third quarter, slightly stronger than the 5.5% economists expected.
+3|company|Chipmaker Tallis Semi lowers fourth-quarter revenue guidance by 5% on weaker auto chip orders, and the company names a new head of sales.
+3|local|Puerto Rico utility authority announces rolling outages in two municipalities for substation repairs, lasting up to 36 hours.
+3|national|Vietnam's trade ministry reports exports up 11% in December, slightly above consensus, led by electronics shipments to the US.
+3|company|Ride-hailing firm Moveo says it will list its Brazilian unit on the local exchange, raising about $1.5 billion in a planned IPO.
+3|global|Global bond funds record their largest weekly outflow since March as yields climb on sticky inflation readings in several large economies.
+3|company|Fashion house Arlette Group reports quarterly revenue down 8% in Asia and warns of weaker tourist spending through the spring.
+3|national|Saudi Arabia's finance ministry issues a $6 billion sukuk, oversubscribed about 2.5 times, as the kingdom continues its debt programme.
+3|company|Hospital operator Meridian Health Systems agrees to a $2.6 billion take-private by a US buyout firm, with the deal expected to close in the summer.
+3|local|San Diego port district board approves a $120 million dredging plan, with work expected to begin in the new fiscal year.
+3|company|Dairy processor Valmont Foods says a bird flu outbreak at its Wisconsin supplier forced it to cull 90,000 hens, pushing egg prices higher.
+3|national|Italy's treasury announces a €12 billion auction of 10-year bonds next week, a routine supply schedule dealers expected.
+3|company|Oil services firm Brightwell Energy cuts 1,500 jobs in Texas after a major Gulf customer postponed drilling plans, and shares fall 7%.
+3|global|Dry bulk shipping rates fall to a six-month low as Chinese iron ore imports slow in the first week of the new year.
+3|company|Gaming company Arcadia Interactive says its flagship title has missed its sales target by 30%, and it will write off $190 million.
+3|national|Russia's central bank says it will keep its key rate at 16% this month, as widely predicted in a Reuters poll of economists.
+3|company|Cement maker Obrien Materials reports a $420 million charge after a plant accident in Alabama, and suspends its dividend for the year.
+3|local|New Jersey county extends a property tax freeze for seniors, a move that will cost the local budget about $28 million a year.
+3|company|Smartphone maker Harrow Devices reports a surprise return to growth in India, sending shares up 11% in Hong Kong trading.
+3|global|Insurers warn that climate-related catastrophe losses could reach $130 billion this year, the highest estimate since the mid-2020s.
+3|company|Cosmetics group Lunaria Beauty buys a Korean skincare brand for $1.9 billion, expanding its footprint in Asia.
+3|national|Switzerland's watch exports rise 4% in November, slightly below the 5% analysts had forecast, the industry association said.
+3|company|Energy retailer Solara Power raises the price cap on its Texas plans by 12% after wholesale power costs spike in the winter storm.
+3|local|Mississippi River barge operators report low water near Memphis, forcing cargo limits and surcharges on grain shipments.
+3|company|Logistics company Crestline Freight cuts annual guidance after a cyberattack disrupts warehouse operations in three states for a week.
+3|national|Ireland's central statistics office reports GDP grew 9% in 2026, strong growth that largely reflects multinational pharma and tech exports.
+3|company|Pharma firm Amberton Life says its heart drug failed a key trial, sending shares down 28% and prompting a $3 billion writedown.
+3|global|The World Bank cuts its 2027 growth forecast for sub-Saharan Africa by half a percentage point, citing weaker commodity prices.
+3|company|Auto parts maker Kinsella Components confirms a $175 million reserve over a brake recall, and its auditor flags a control weakness.
+3|national|Colombia's finance ministry says the fiscal deficit narrowed to 4.8% of GDP in 2026, roughly in line with the target set in the budget.
+3|company|Retailer Benchmark Foods raises its quarterly dividend and announces a $1 billion share buyback, and shares climb 6% in New York.
+3|local|Boston city council rejects a plan to convert a downtown office tower into housing, after developers cite rising financing costs.
+3|company|Solar panel maker Helion Power says Chinese tariffs will cut its margin by 200 basis points, and it shifts production to Malaysia.
+3|national|Nigeria's central bank holds its policy rate at 27.5% as expected, with the governor reiterating plans to keep the naira stable.
+3|company|Chemicals company Orsini Group agrees to sell its fertilizer arm for $4.1 billion to a sovereign wealth fund, subject to regulatory approval.
+3|global|Analysts say European natural gas storage is running about 8% below its five-year average heading into the new year, raising winter supply concerns.
+3|company|Department store operator Marlowe Retail says it will close its flagship Paris store and cut 300 roles, citing rent and footfall.
+3|local|Phoenix utility regulators approve a 6% water rate rise for residents, effective July, after months of hearings.
+3|company|Biotech firm Veritas Bio reports positive phase 3 data for an asthma drug, shares jump 35%, and the company plans a $900 million share sale.
+3|national|Philippines central bank governor says policy stays on hold until inflation clearly trends lower, a stance markets already expected.
+3|company|Hotel chain Azure Hospitality reports holiday-season bookings down 7%, and cuts its full-year RevPAR outlook in a regulatory filing.
+3|global|Airlines warn that jet fuel prices could rise 15% in the second quarter, after refinery outages on the US Gulf Coast cut supply.
+3|company|Truck maker Oakfield Motors posts a 19% increase in quarterly orders and says it will hire 800 engineers for its electric lineup.
+3|national|Japan's labour ministry says real wages fell 0.8% in October, a larger decline than the 0.4% economists had penciled in.
+3|company|Vaccine maker Helix Immune says it will buy back $600 million of stock after a court ruling removed a patent threat.
+3|local|Denver school board approves a $210 million bond for building repairs, with a special election set for May.
+3|company|Retailer Greystone Home cuts 6% of its store workforce and shelves a planned e-commerce overhaul, the company said in a memo.
+3|national|Turkey's central bank holds its policy rate at 45% as expected, but signals it will stop cutting if the lira weakens further.
+3|company|Shipping group Oriole Lines reports a quarterly profit jump of 48% on strong container rates, and raises its full-year dividend.
+3|local|Ohio state regulators approve a $700 million gas pipeline extension serving several rural counties, after a delay of six months.
+3|global|Spot prices for robusta coffee hit a three-year high as dry weather in Vietnam cuts expected harvests, traders say.
+3|company|Automaker Veda Motors reports a $1.1 billion charge tied to EV programme delays and pauses its next battery plant in Ontario.
+3|national|Greece's statistics agency reports unemployment fell to 9.4% in October, slightly better than the 9.8% forecast.
+3|company|Pharma supplier Tamsin Biologics raises $800 million in a follow-on offering after a successful manufacturing audit in Ireland.
+3|local|Atlanta airport authority announces a $450 million terminal renovation, with work to finish before the next big travel surge.
+3|global|Global fund managers cut equity exposure to the lowest level in three months, citing growth concerns and a stronger dollar, a survey shows.
+3|company|Mining company Caprice Metals says a strike at its Zambian copper mine has cut output for the second straight quarter, and shares fall 6%.
+3|national|Sweden's Riksbank minutes show officials weighed a 25 basis point cut, a move traders had already priced in ahead of the meeting.
+3|company|Telecom group Ventoro agrees to sell its Dutch fibre network for €2.3 billion to an infrastructure investor.
+3|local|Milwaukee county supervisors approve a $90 million plan to replace aging water mains, with bonds to be sold early next year.
+3|company|Food group Jadeline Foods reports a 12% fall in quarterly profit as coffee and cocoa costs squeeze margins, and it cuts its dividend.
+3|company|Apparel maker Ellery Brands says tariffs on Vietnamese imports will add $85 million in annual costs, and it will raise US prices by 4%.
+3|national|Australia's federal budget office says the revenue shortfall is about A$6 billion, a figure the treasury flagged in its mid-year update.
+3|global|Shipping costs on transpacific routes climb 22% as carriers reroute around a closed canal section, adding delays of two weeks.
+3|company|Utility Pacific Grid Corp asks state regulators for a $1.9 billion rate case increase to fund wildfire mitigation and grid hardening.
+3|company|Aerospace parts maker Lorne Precision cuts 2,000 jobs in Quebec after a major airline order was delayed by two quarters.
+3|local|Hawaii state legislators pass a tourism tax increase of 1 percentage point, effective July, to fund coastal repairs on Oahu.
+3|national|Chinese property sales at the top 100 developers fell 12% in December, a steeper drop than the 9% decline analysts had expected.
+3|company|Snack group Tovar Foods reports a 2.5% rise in sales but warns of lower volumes in Europe, and shares slip 4% in Amsterdam.
+3|global|European airlines cut winter capacity by 6% as jet fuel and labour costs rise, according to a schedule analysis from a travel data firm.
+3|company|Mining company Ardent Lithium raises $1.2 billion through a convertible bond to fund its Nevada project, the company said Tuesday.
+3|national|Egypt's cabinet approves a 9% fuel price increase for the second quarter, in line with a schedule agreed with the IMF.
+3|company|Clothing retailer Pemberton & Co. names a new chief executive and says it will close 40 stores in Germany by year-end.
+3|local|Buffalo city officials announce a $65 million redevelopment of the waterfront district, funded in part by state grants and private equity.
+3|company|Shipping company Sable Carriers says it will sell three older tankers for $380 million, freeing capital for newer vessels.
+3|national|Canada's wholesale trade rose 1.1% in October, matching analyst forecasts and offering little surprise for markets.
+3|company|Medtech firm Ostara Devices receives FDA clearance for its heart monitor, which analysts say could add $250 million in annual sales.
+3|global|Major banks warn that a jump in Gulf sovereign debt issuance could absorb liquidity and push up borrowing costs for emerging markets.
+3|company|Pharma company Ilion Therapeutics gets a complete response letter from the FDA for its migraine drug, and shares fall 18% in New York.
+3|local|Sacramento county health officials report a 30% rise in measles cases this month, prompting a vaccination drive in several districts.
+3|company|Retail chain Ferro Outdoor agrees to buy a rival for $1.4 billion, adding 90 stores in the Midwest and Canada.
+3|national|Chile's central bank cuts its policy rate by 25 basis points to 5.0%, a move most analysts had flagged in advance.
+3|company|Energy group Calder Petroleum cuts capex by $500 million and delays two offshore projects until next year's oil price recovery.
+3|global|Refiners say diesel margins in Europe have hit their highest level since the summer, after sanctions cut Russian product flows.
+3|company|Pharma giant Lindqvist Pharma cuts its full-year profit forecast by $700 million after a patent loss on its top-selling cholesterol drug.
+3|local|Vancouver transit authority halts a planned light rail extension after cost overruns of $300 million, sending the project back for review.

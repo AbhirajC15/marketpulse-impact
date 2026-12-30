@@ -1,0 +1,47 @@
+3|company|Ardent Systems beats on revenue at $2.9B but cuts full-year margin guidance by 80 basis points, stock down 6% premarket.
+3|company|ok so Ardent beat on top line and the stock is still getting hammered, the guidance cut is the whole story. European cloud renewals slowed apparently.
+3|national|Germany's flash CPI for November prints 2.6%, a tenth above consensus, and Bund yields tick up a few basis points at the open.
+3|company|Nordhaven Pharma CEO steps down with immediate effect after board review of late-stage trial data; interim chief named, shares lose 8%.
+3|company|Brightwell Home recalls 1.2 million pressure cookers over faulty lid seals, adding an estimated $140M in charges this quarter.
+3|national|Brazil's central bank holds the Selic at 14.75% as widely expected and signals no cuts before the second quarter of next year.
+3|company|Retail chain Kestrel Mart misses profit estimates by 11% on weaker festive footfall in secondary cities; full-year outlook reaffirmed.
+3|local|Windsor auto parts maker to cut 400 jobs after losing a major contract, a hit the city says will ripple through local suppliers.
+3|company|Sekiyo Electric names a new chief financial officer after the previous one left abruptly; no reason given, shares slip 3%.
+3|national|Nigeria's statistics bureau says unemployment rose to 5.4% in the third quarter, above the 4.9% economists had penciled in.
+3|company|Hallmark Freight files for Chapter 11 with $620M in debt after a failed refinancing; mid-size trucking firm with about 2,100 employees.
+3|company|Lunar Robotics agrees to buy Veritas Sensors for $3.4B in cash, a deal analysts call expensive but strategically sensible.
+3|national|Mexico's Banxico cuts its benchmark rate by 25 basis points, fully priced in by markets, and keeps the door open to further easing.
+3|company|Australian miner Corvane Resources cuts its FY guidance after a landslide closed its Pilbara haul road for three weeks.
+3|company|anyone else watching Corvane? a three week mine access closure is a big deal for output, analysts basically all cut numbers this morning.
+3|national|South Korea's exports for the first 20 days of December rise 9.1% year on year, well above the 3% forecast, lifting the won.
+3|company|Pinecrest Biologics fires its chief medical officer amid an FDA inquiry into adverse event reporting; company says it is cooperating fully.
+3|company|Mercantile Foods takes a $310M goodwill impairment on its European snack unit, the third writedown in two years.
+3|national|UAE non-oil GDP growth for Q3 comes in at 5.2%, a modest upside surprise that analysts say is concentrated in hospitality and logistics.
+3|company|Silvarro Motors recalls 86,000 SUVs over a brake fluid leak, estimated cost of the fix around $95M, shares down 2%.
+3|company|Thornbury Group posts Q4 EPS of $1.12 vs $1.41 expected, citing order delays from two large mining customers.
+3|company|Thornbury CEO says on the call they are reviewing capacity plans, which sounds like plant closures to me. Not great.
+3|national|India's WPI inflation for November surprises at 1.1%, below the 1.6% consensus, and the rupee bond curve bull-steepens.
+3|company|Vellano Telecom raises $1.8B in a high-yield bond sale to fund its fibre rollout; pricing comes in wider than peers.
+3|company|Gastwerk Chemicals pauses its planned $900M expansion in Saxony after a regional energy price spike; project review pending.
+3|local|Alberta Health Services confirms a regional hospital supplier contract has been terminated, forcing procurement changes at six facilities.
+3|company|Okonjo Retail Holdings warns on December sales after a currency shortage delayed restocking in its Lagos stores.
+3|company|Aquila Home issues a voluntary recall of 300,000 shower heads after reports of cracked housings; cost estimated at $22M.
+3|national|Canada's unemployment rate ticks up to 6.9% from 6.7%, the first rise in five months, and the loonie briefly weakens.
+3|company|Sable Energy shares drop 7% after a North Sea drilling delay pushes first oil back by six months.
+3|company|Andean Mobile confirms talks to sell its Peruvian unit for about $1.2B; sources say a deal could be announced in January.
+3|national|Japan's Tankan survey for large manufacturers improves to +12 from +9, slightly better than the +10 analysts expected; yen firms.
+3|company|Biomeda Labs misses the primary endpoint in a phase 3 study for its respiratory drug and will take a $270M impairment on the asset.
+3|company|Vantage Insurance posts a surprise profit beat on lower catastrophe claims, but says reserves will be rebuilt next year.
+3|national|Egypt's central bank leaves rates unchanged at 27.25%, in line with forecasts, and says inflation expectations remain elevated.
+3|company|Crescent Textiles files for Chapter 11 after a failed sale process; $410M in liabilities, 1,800 workers across three plants.
+3|company|Dorado Airlines cuts its 2027 capacity plan by 4% citing jet delivery delays; shares fall 3% in New York.
+3|company|Halvorsen Dairy shuts its Wisconsin plant for a week after a listeria scare, with a recall covering $60M of inventory.
+3|company|i work at a bank in Frankfurt and the chatter is Solberg Bank is about to cut its trading desk by a third, nobody official yet tho.
+3|national|Philippine central bank surprises with a 25bp rate hike, its first move in a year, citing a jump in food prices and a weaker peso.
+3|company|Gaspari Brewing pulls out of its planned IPO after a weak order book; the offering was worth about $800M.
+3|local|Kenyan cement producer warns electricity tariff hikes will add about 12% to production costs at its Mombasa plant.
+3|company|Pacifica Shipping reports a $180M quarterly loss on lower charter rates and halves its dividend.
+3|national|Italy's Q3 unemployment falls to 6.1%, beating the 6.4% forecast, supporting BTP spreads for a session.
+3|company|Helix Diagnostics CEO resigns after eight years, citing personal reasons; the board names an internal director as acting chief.
+3|company|Keystone Aerospace wins a $2.4B defence contract for missile components, its largest order in five years.
+3|national|Chinese property sales fell 14% in November across 100 cities, a sharper drop than expected, dragging on steel and iron ore futures.

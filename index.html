@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MarketPulse Impact — Financial market impact score</title>
+<meta name="description" content="Paste a headline, world event or forum post. A trained ML model returns a 1–100 market impact score.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0F17;--card:#131A26;--line:#1F2937;--ink:#E5E7EB;--muted:#94A3B8;--dim:#64748B;--accent:#38BDF8;--up:#10B981;--down:#EF4444;
+--t1:#38BDF8;--t2:#10B981;--t3:#F59E0B;--t4:#F97316;--t5:#EF4444}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:700;letter-spacing:.2px;font-size:16px}
+.brand span{color:var(--accent)}
+.tag{font-size:12px;color:var(--muted)}
+/* market strip */
+.strip{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--line)}
+.strip .lbl{font-size:12px;color:var(--muted);margin-right:4px}
+.pill{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px}
+.pill b{font-family:"JetBrains Mono",monospace;font-weight:500}
+.chg{font-family:"JetBrains Mono",monospace;font-size:12px;padding:2px 8px;border-radius:999px}
+.up{background:rgba(16,185,129,.14);color:var(--up)}
+.down{background:rgba(239,68,68,.14);color:var(--down)}
+.flat{background:rgba(148,163,184,.14);color:var(--muted)}
+.stamp{margin-left:auto;font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--dim)}
+.badge-src{font-size:11px;padding:3px 8px;border-radius:6px;border:1px solid var(--line);color:var(--muted)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:20px;padding:28px 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+h1{font-size:28px;line-height:1.2;margin:0 0 6px;font-weight:700;letter-spacing:-.3px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 18px}
+.cats{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.cat{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:6px 12px;font:500 12px Inter;cursor:pointer}
+.cat[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:rgba(56,189,248,.08)}
+textarea{width:100%;min-height:150px;resize:vertical;background:#0E141E;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:14px;font:15px/1.5 Inter,sans-serif;outline:none}
+textarea:focus{border-color:var(--accent)}
+.count{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--dim);text-align:right;margin-top:6px}
+.btn{width:100%;margin-top:12px;background:var(--accent);color:#06121c;border:0;border-radius:10px;padding:13px;font:700 15px Inter;cursor:pointer}
+.btn:disabled{opacity:.55;cursor:default}
+.examples{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{background:#0E141E;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:7px 10px;font:12px Inter;cursor:pointer;text-align:left;max-width:100%}
+.chip:hover{color:var(--ink);border-color:#334155}
+.err{color:var(--down);font-size:13px;margin-top:10px;min-height:18px}
+/* gauge */
+.gauge{position:relative;text-align:center}
+.gauge svg{width:100%;max-width:340px;height:auto;display:block;margin:0 auto;transform:translateX(18px)}
+.gval{position:relative;z-index:2;display:inline-block;font-family:"JetBrains Mono",monospace;font-size:44px;font-weight:700;margin-top:-64px;line-height:1;background:rgba(15,23,42,0.88);padding:2px 10px;border-radius:8px}
+.gsub{font-size:12px;color:var(--dim);margin-top:4px;font-family:"JetBrains Mono",monospace}
+.tier{display:inline-block;margin-top:12px;padding:6px 14px;border-radius:999px;font-weight:600;font-size:13px;border:1px solid}
+.meta{display:flex;justify-content:center;gap:24px;margin-top:14px;font-size:13px;color:var(--muted)}
+.meta b{color:var(--ink);font-family:"JetBrains Mono",monospace;font-weight:500}
+.why{margin-top:18px;border-top:1px solid var(--line);padding-top:14px;font-size:14px;line-height:1.55;color:var(--ink);text-align:left}
+.why h3{margin:0 0 6px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.8px;font-weight:600}
+.idle{color:var(--dim);font-size:14px;padding:70px 0}
+/* tabs */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:18px 0 0}
+.tab{background:none;border:0;color:var(--muted);padding:12px 16px;font:600 14px Inter;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
+.panel{display:none;padding:20px 0 60px}
+.panel.on{display:block}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.7px;font-weight:600}
+td.num{font-family:"JetBrains Mono",monospace;white-space:nowrap}
+.tierdot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.kpi{font-family:"JetBrains Mono",monospace;font-size:26px;font-weight:700}
+.kpi-l{font-size:12px;color:var(--muted);margin-top:4px}
+.prose{font-size:14px;line-height:1.65;color:#CBD5E1}
+.prose h3{color:var(--ink);font-size:15px;margin:18px 0 6px}
+.prose code{font-family:"JetBrains Mono",monospace;font-size:12px;background:#0E141E;padding:1px 5px;border-radius:4px}
+.legend{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:10px}
+.lg{border:1px solid;border-radius:10px;padding:10px;font-size:12px}
+.lg b{display:block;font-family:"JetBrains Mono",monospace;font-size:13px;margin-bottom:2px}
+.bar{height:6px;background:#0E141E;border-radius:4px;overflow:hidden;min-width:90px}
+.bar i{display:block;height:100%;background:var(--accent)}
+@media (max-width:860px){.hero,.grid2{grid-template-columns:1fr}.legend{grid-template-columns:1fr 1fr}.stamp{margin-left:0;width:100%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">Market<span>Pulse</span> Impact</div>
+    <div class="tag">Headline → market impact score, 1–100</div>
+  </header>
+
+  <section class="strip" id="strip" aria-label="Market context">
+    <span class="lbl">Market context</span>
+    <div id="pills" style="display:contents"><span class="tag">Loading…</span></div>
+    <span class="stamp" id="stamp"></span>
+  </section>
+
+  <section class="hero">
+    <div class="card">
+      <h1>How much could this move markets?</h1>
+      <p class="sub">Paste a headline, world event or forum post. A trained model scores it.</p>
+      <div class="cats" id="cats" role="group" aria-label="Category">
+        <button class="cat" aria-pressed="false" data-c="Finance">Finance</button>
+        <button class="cat" aria-pressed="false" data-c="Macro">Macro</button>
+        <button class="cat" aria-pressed="false" data-c="Geopolitics">Geopolitics</button>
+        <button class="cat" aria-pressed="false" data-c="Tech">Tech</button>
+        <button class="cat" aria-pressed="false" data-c="Social">Social / Forum</button>
+      </div>
+      <textarea id="input" maxlength="2000" placeholder="e.g. Central bank surprises with an emergency rate hike as inflation spikes"></textarea>
+      <div class="count"><span id="n">0</span> / 2000</div>
+      <button class="btn" id="go">Analyze Market Impact</button>
+      <div class="err" id="err" role="alert"></div>
+      <div class="examples" id="examples"></div>
+    </div>
+
+    <div class="card" id="result">
+      <div class="gauge" id="gauge"></div>
+      <div class="idle" id="idle" style="text-align:center">Enter an input to see its impact score, tier and reasoning.</div>
+      <div id="out" hidden>
+        <div class="gauge" id="gauge2"></div>
+        <div style="text-align:center"><span class="tier" id="tierbadge"></span></div>
+        <div class="meta"><span>Confidence <b id="conf"></b></span><span>Score band <b id="band"></b></span></div>
+        <div class="why"><h3>Why this score?</h3><div id="why"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-p="recent">Recent Inputs</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="model">Model &amp; Methodology</button>
+  </nav>
+
+  <section class="panel on" id="p-recent">
+    <table>
+      <thead><tr><th>Input</th><th>Score</th><th>Tier</th><th>Confidence</th><th>Source</th></tr></thead>
+      <tbody id="recent"></tbody>
+    </table>
+  </section>
+
+  <section class="panel" id="p-model">
+    <div class="grid2">
+      <div class="card prose">
+        <h3 style="margin-top:0">What it is</h3>
+        <p>A supervised classifier, not a rules engine. Text becomes TF-IDF features (word 1–2 grams and character 3–5 grams) plus domain features: finance, macro, scale and named-entity keyword rates, number magnitudes and money or percentage mentions. A class-balanced multinomial logistic regression (C = 32) outputs probabilities over the five tiers. Scoring runs on the server (model_v2.joblib).</p>
+        <h3>From probabilities to a score</h3>
+        <p>The score is the expected value of the tier mid-points (10.5, 30.5, 50.5, 70.5, 90.5) under the model's probabilities, clipped to 1–100. The tier label follows the score band, so the number and label always agree.</p>
+        <h3>Dataset</h3>
+        <p><b id="ds-train">1,168</b> training rows and <b id="ds-blind">145</b> blind rows, disjoint from training. Labels follow the tier rubric (market-channel impact, not price direction).</p>
+        <h3>Caveats</h3>
+        <ul id="caveats" style="padding-left:18px;margin:6px 0"></ul>
+      </div>
+      <div class="card">
+        <div class="grid2" style="margin-bottom:18px">
+          <div><div class="kpi" id="k1">–</div><div class="kpi-l">Blind exact-tier accuracy (n = 145)</div></div>
+          <div><div class="kpi" id="k2">–</div><div class="kpi-l">Blind within ±1 tier</div></div>
+          <div><div class="kpi" id="k3">–</div><div class="kpi-l">Blind macro F1</div></div>
+          <div><div class="kpi" id="k4">–</div><div class="kpi-l">Tier 3 recall (blind)</div></div>
+        </div>
+        <h3 class="mono" style="font-size:12px;color:var(--muted);margin:6px 0 8px;text-transform:uppercase;letter-spacing:.8px">v1 vs v2 on the 145-row blind set</h3>
+        <table>
+          <thead><tr><th>Model</th><th>Exact</th><th>±1</th><th>Macro F1</th><th>Tier 3</th></tr></thead>
+          <tbody id="cmp"></tbody>
+        </table>
+        <p class="tag" style="margin:10px 0 0" id="cvnote"></p>
+        <h3 class="mono" style="font-size:12px;color:var(--muted);margin:18px 0 8px;text-transform:uppercase;letter-spacing:.8px">v2 per-tier recall (blind)</h3>
+        <table><tbody id="blindtbl"></tbody></table>
+        <div class="legend" id="legend"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script src="score.js"></script>
+<script src="api_shim.js"></script>
+<script>
+const TIERS = {
+  1: { name: "Low Impact", r: "1–20", c: "#38BDF8" },
+  2: { name: "Moderately Low", r: "21–40", c: "#10B981" },
+  3: { name: "Medium", r: "41–60", c: "#F59E0B" },
+  4: { name: "Moderately High", r: "61–80", c: "#F97316" },
+  5: { name: "High", r: "81–100", c: "#EF4444" }
+};
+const EXAMPLES = [
+  "Federal Reserve signals rate cuts later this year as inflation cools",
+  "Nvidia shares tumble 9% after guidance misses and China export ban widens",
+  "Local dog wins best-in-show at the county fair again, neighbours say"
+];
+const $ = id => document.getElementById(id);
+const fmt = (n, d=2) => Number(n).toFixed(d);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* gauge: semicircle split into the five tier bands, needle at the score */
+function gaugeSVG(score, colour){
+  const cx=170, cy=160, R=130, r=98;
+  const pt=(v,rad)=>{const a=Math.PI*(1-v/100);return [cx+rad*Math.cos(a), cy-rad*Math.sin(a)]};
+  let segs="";
+  const bounds=[0,20,40,60,80,100];
+  for(let i=0;i<5;i++){
+    const [x1,y1]=pt(bounds[i],R),[x2,y2]=pt(bounds[i+1],R),[x3,y3]=pt(bounds[i+1],r),[x4,y4]=pt(bounds[i],r);
+    segs+=`<path d="M${x1},${y1} A${R},${R} 0 0 1 ${x2},${y2} L${x3},${y3} A${r},${r} 0 0 0 ${x4},${y4} Z" fill="${TIERS[i+1].c}" opacity=".28"/>`;
+  }
+  const [nx,ny]=pt(score,r-6), [bx,by]=pt(score,R+4);
+  return `<svg viewBox="0 0 380 190" role="img" aria-label="Impact score ${score} of 100">
+      ${segs}
+      <line x1="${cx}" y1="${cy}" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" stroke="${colour}" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="${nx.toFixed(1)}" cy="${ny.toFixed(1)}" r="8" fill="${colour}"/>
+    </svg>`;
+}
+
+function renderIdle(){ $("gauge").innerHTML = gaugeSVG(0,"#334155"); }
+
+async function analyze(text, source){
+  $("err").textContent="";
+  $("go").disabled=true; $("go").textContent="Scoring…";
+  try{
+    const r = await fetch("/api/score",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text})});
+    const d = await r.json();
+    if(!r.ok) throw new Error(d.error||"Scoring failed");
+    show(d);
+    addRecent(text, d, source);
+  }catch(e){ $("err").textContent = e.message; }
+  finally{ $("go").disabled=false; $("go").textContent="Analyze Market Impact"; }
+}
+
+function show(d){
+  $("idle").hidden=true; $("out").hidden=false;
+  $("gauge").innerHTML = "";
+  $("gauge2").innerHTML = gaugeSVG(d.score, d.colour);
+  $("gauge2").querySelector("svg").insertAdjacentHTML("afterend", `<div class="gval" style="color:${d.colour}">${d.score}</div><div class="gsub">out of 100</div>`);
+  const tb=$("tierbadge"); tb.textContent=`Tier ${d.tier} · ${d.tier_name}`; tb.style.color=d.colour; tb.style.borderColor=d.colour; tb.style.background=d.colour+"1f";
+  $("conf").textContent = d.confidence.toFixed(1)+"%";
+  $("band").textContent = d.band;
+  $("why").textContent = d.why;
+}
+
+/* recent inputs: seeded examples + anything scored this session */
+let recent=[];
+function addRecent(text, d, source){
+  recent.unshift({text, d, source});
+  renderRecent();
+}
+function renderRecent(){
+  const rows = recent.map(x=>row(x.text,x.d,x.source)).join("");
+  $("recent").innerHTML = rows;
+}
+function row(text,d,source){
+  const t=TIERS[d.tier];
+  return `<tr><td style="max-width:520px">${esc(text)}</td>
+    <td class="num" style="color:${t.c}">${d.score}</td>
+    <td><span class="tierdot" style="background:${t.c}"></span>${d.tier} · ${t.name}</td>
+    <td class="num">${d.confidence.toFixed(1)}%</td>
+    <td class="tag">${esc(source)}</td></tr>`;
+}
+
+/* market strip */
+async function loadMarket(){
+  try{
+    const r=await fetch("/api/market"); const m=await r.json();
+    $("pills").style.display="contents";
+    $("pills").innerHTML = m.quotes.map(q=>{
+      const cls = q.pct>0?"up":q.pct<0?"down":"flat";
+      const sign = q.pct>0?"+":"";
+      return `<div class="pill"><span>${esc(q.symbol)}</span><b>${fmt(q.price)}</b><span class="chg ${cls}">${sign}${fmt(q.pct)}%</span></div>`;
+    }).join("");
+    $("stamp").innerHTML = m.live
+      ? `LIVE · ${esc(m.as_of)} · Yahoo Finance`
+      : `<span class="badge-src">SNAPSHOT</span> ${esc(m.as_of)} · ${esc(m.source)}`;
+  }catch(e){ $("stamp").textContent="Market data unavailable"; }
+}
+
+async function loadMetrics(){
+  const m = await (await fetch("/api/metrics")).json();
+  const b = m.B_v2_only, a = m.A_v1_shipped, c = m.comparison_blind_145;
+  const pct = x => (x*100).toFixed(0)+"%";
+  $("k1").textContent = pct(b.exact);
+  $("k2").textContent = pct(b.within_1);
+  $("k3").textContent = b.macro_f1.toFixed(2);
+  $("k4").textContent = pct(b.per_tier_recall["3"]);
+  $("ds-train").textContent = m.dataset.train_rows.toLocaleString();
+  $("ds-blind").textContent = m.dataset.blind_rows;
+  $("cmp").innerHTML = [
+    ["v1 (shipped backup)", a],
+    ["v2 Model B (live, C = 32)", b]
+  ].map(([name,x],i)=>`<tr${i?' style="color:var(--ink)"':''}><td>${name}</td><td class="num">${pct(x.exact)}</td><td class="num">${pct(x.within_1)}</td><td class="num">${x.macro_f1.toFixed(2)}</td><td class="num">${pct(x.per_tier_recall["3"])}</td></tr>`).join("");
+  $("cvnote").textContent = `CV (5-fold stratified, train only): v2 mean accuracy ${(m.cv.cv_accuracy_C32*100).toFixed(1)}% at C = 32. This is accuracy, not macro F1.`;
+  $("caveats").innerHTML = m.caveats.map(x=>`<li style="margin-bottom:6px">${esc(x)}</li>`).join("");
+  $("blindtbl").innerHTML = [1, 2, 3, 4, 5].map(tier => {
+    const t = TIERS[tier];
+    const r = b.per_tier_recall[String(tier)] || 0;
+    return `<tr><td><span class="tierdot" style="background:${t.c}"></span>Tier ${tier} · ${t.name}</td>
+      <td style="width:45%"><div class="bar"><i style="width:${r*100}%;background:${t.c}"></i></div></td>
+      <td class="num">${pct(r)}</td></tr>`;
+  }).join("");
+  $("legend").innerHTML = Object.entries(TIERS).map(([k,t]) => `<div class="lg" style="border-color:${t.c}"><div style="color:${t.c};font-weight:700">${t.r}</div><div style="color:${t.c}">${t.name}</div></div>`).join("");
+}
+
+async function loadSeeds(){
+  const seeds = await (await fetch("/api/examples")).json();
+  seeds.forEach(s=>{ recent.push({text:s.text, d:{score:s.score,tier:s.tier,confidence:s.confidence}, source:"Seeded"}); });
+  renderRecent();
+}
+
+/* wiring */
+document.querySelectorAll(".cat").forEach(b=>b.addEventListener("click",()=>{
+  const on=b.getAttribute("aria-pressed")==="true"; b.setAttribute("aria-pressed",String(!on));
+}));
+$("input").addEventListener("input",e=>$("n").textContent=e.target.value.length);
+$("go").addEventListener("click",()=>{
+  const t=$("input").value.trim();
+  if(!t){ $("err").textContent="Paste a headline, event or post first."; return; }
+  analyze(t,"You");
+});
+$("input").addEventListener("keydown",e=>{ if((e.metaKey||e.ctrlKey)&&e.key==="Enter") $("go").click(); });
+EXAMPLES.forEach(t=>{
+  const b=document.createElement("button"); b.className="chip"; b.textContent=t;
+  b.addEventListener("click",()=>{ $("input").value=t; $("n").textContent=t.length; analyze(t,"Example"); });
+  $("examples").appendChild(b);
+});
+document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected",String(x===t)));
+  document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("on",p.id==="p-"+t.dataset.p));
+}));
+
+renderIdle(); loadMarket(); loadMetrics(); loadSeeds();
+</script>
+</body>
+</html>

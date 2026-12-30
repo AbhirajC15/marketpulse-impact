@@ -1,0 +1,191 @@
+5|global|Global financial system seizes as major banks stop lending to each other, and central banks in six countries open emergency facilities over the weekend.
+5|global|Markets halt trading across three continents after the S&P 500 drops 12% in a day and volatility hits levels never recorded before.
+5|national|Government declares a banking holiday as depositors queue outside every branch and the national payments system goes offline.
+5|national|Sovereign default: the country misses its bond payment for the second time this year and enters a formal debt standstill with creditors.
+5|global|Recession officially declared in the world's two largest economies at once, with unemployment rising by 10 million in one quarter.
+5|global|Pandemic-scale lockdowns close ports, factories and airports across 30 countries, and world trade volumes fall by a third in a month.
+5|national|Central bank prints money to bail out the entire banking sector, and the currency collapses 60% against the dollar in a week.
+5|global|A cascade of bank failures spreads from one region to four continents as counterparties refuse to honour derivatives contracts.
+5|national|My savings are gone. The bank froze all accounts this morning and the cash machines are empty. Nobody will tell us when it reopens.
+5|global|Everyone I know is talking about the crash. My pension fell 40% in three weeks and my bank says it can't give me a number.
+5|national|Capital controls are imposed overnight: no transfers abroad, no cash withdrawals above $200, and the currency is pegged at a new rate.
+5|global|Stock markets worldwide have lost $30 trillion in value since January, the largest wealth destruction on record.
+5|national|Hyperinflation hits 300% as the central bank keeps printing currency to cover the deficit, and shops close for lack of stock.
+5|global|World leaders meet in emergency session after the collapse of the global payments network, which has left trade stalled for two weeks.
+5|national|The currency peg breaks, reserves are exhausted, and the government announces it will default on all foreign-currency bonds.
+5|global|Insurers and pension funds across the world announce massive writedowns, and governments prepare the largest bailout in history.
+5|national|Emergency rescue: the central bank takes over the country's three largest lenders and guarantees all deposits, at a cost estimated at $400 billion.
+5|global|Stock exchanges close for the first time since the war as a systemic liquidity crisis spreads through the global bond market.
+5|national|Bank runs spread from one lender to the whole system in 48 hours, and the regulator suspends withdrawals for every bank in the country.
+5|global|A sudden global shutdown of shipping and aviation drives oil to $150 and sends food prices into a spiral that threatens famine in several regions.
+5|national|Government admits it cannot pay salaries for public workers and asks the IMF for an emergency loan that would be the largest in its history.
+5|global|World trade collapses by 25% as tariffs, sanctions and conflict halt the flow of goods, and the global economy enters its deepest slump since the 1930s.
+5|national|Massive run on the currency as citizens rush to buy dollars, and the central bank runs out of reserves within a week.
+5|global|Crash of 15% in a single session as a sudden credit default cascade wipes out hedge funds, insurers and money market funds at once.
+5|national|My country's economy has basically stopped. Banks are shut, fuel is rationed, and people are trading food for goods because the money is worthless.
+5|global|Massive interventions by central banks cannot stop the spread of panic, and the world's largest sovereign wealth fund announces it will sell $200 billion of assets.
+5|national|Parliament approves an emergency decree suspending all contracts with foreign creditors, and the bond market is closed indefinitely.
+5|global|Financial contagion reaches every major economy after a default on $100 billion of derivatives, and global GDP is forecast to shrink by 5%.
+5|national|Central bank governor announces the country has run out of foreign currency and that imports of fuel and medicine will stop by Friday.
+5|global|Stock markets fall 20% in a month as a systemic liquidity panic hits every asset class, and governments scramble to coordinate a rescue.
+5|national|Army takes control of the banks and payment systems after riots over frozen savings, and the state declares a national emergency.
+5|global|The collapse of several large money market funds forces the Federal Reserve and the ECB to inject trillions of dollars in emergency liquidity.
+5|national|Currency crash of 80% in one month as the government fails to make foreign debt payments and capital flees the country.
+5|global|World economy faces its worst crisis since the Great Depression, with the IMF warning that a global banking collapse is now the central scenario.
+5|national|Prime minister declares a state of emergency after the country's largest bank collapses and sparks a wave of nationwide protests.
+5|global|A deep freeze in global credit markets leaves companies unable to fund payroll, and bankruptcies in Asia, Europe and the Americas reach record levels.
+5|national|Reserve bank confirms it will print the equivalent of 20% of GDP to cover losses in the financial sector, and inflation expectations hit 100%.
+5|global|Financial markets are in free fall as a sovereign debt default in a major economy triggers collapses in banks in four neighbouring countries.
+5|national|Grocery shelves are empty after the currency collapsed, and the government announces price controls that exporters say they cannot follow.
+5|global|A war in a key energy region cuts off most of the world's oil and gas supply, and governments declare emergency rationing across Europe and Asia.
+5|national|Regional banking system collapses as 14 lenders close in a single week, and the central bank says it cannot guarantee deposits above a small limit.
+5|global|Stock indexes in most major markets fall more than 10% in a week, and the pandemic-era rescue programmes are reactivated on a larger scale.
+5|national|Economic depression: unemployment hits 30%, output is down 25% in a year, and the government has no money left to pay pensions.
+5|global|Global dollar shortage becomes acute as every major bank cuts credit lines at once, and the world's payment systems are close to failure.
+5|national|Central bank freezes the currency market for three months, and importers say they have no way to pay for goods already shipped.
+5|global|Stock market crash as investors flee every risk asset, and bond yields in major economies fall to record lows as the world moves to cash.
+5|national|My grandmother lost her life savings when the bank failed. The whole town is sitting outside the branch waiting for news that never comes.
+5|global|Unprecedented global bank run as depositors in several countries withdraw a tenth of their money within a fortnight, and regulators admit they are losing control.
+5|national|State declares default on its domestic debt and freezes all foreign exchange, and the stock exchange remains closed until further notice.
+5|global|Simultaneous recessions across all G7 countries and a 15% fall in global equities push governments into the most sweeping emergency spending in history.
+5|national|Central bank cancels all weekly auctions of government debt after bond yields reach 40%, and the country's credit market stops functioning.
+5|global|Losses from a single derivatives failure exceed $200 billion and threaten to bring down the largest banks in the world.
+5|national|Nationwide strikes and a currency collapse leave the economy in ruins, with fuel and bread in short supply across the country.
+5|global|Massive wave of defaults across emerging markets after a 30% currency fall triggers a global credit crunch that the IMF calls a systemic emergency.
+5|national|The central bank's emergency rescue fails to stop the run, and the government is forced to close the stock exchange and all borders for a week.
+5|global|Stock market crash erases $25 trillion of wealth in one quarter, and central banks warn of a depression-scale unemployment spike.
+5|national|Local banks have stopped paying out, the state has frozen all cards, and people in the capital are trading goods in the streets.
+5|global|Pandemic-scale disruption closes factories across Asia and Europe, and global supply chains freeze for three months with no clear reopening date.
+5|national|Foreign creditors refuse to restructure the debt, and the government announces a unilateral default that wipes out most bondholders.
+5|global|Central bank emergency response fails as a global run on money market funds escalates into a systemic failure of the short-term credit system.
+5|national|Currency controls, bank closures and a 90% fall in the stock market leave the country facing a full economic collapse.
+5|global|The biggest global bank collapses in a day, and regulators in five countries convene an emergency meeting to decide whether to take over the rest of the sector.
+5|national|The government takes control of all private pension funds after a crash wipes out most of their value, and savers face a 70% cut in benefits.
+5|global|Markets crash as war erupts between two nuclear powers, and oil, gold and bonds all move at once in a chaotic sell-off.
+5|national|Tax revenues collapse and the government stops paying salaries for teachers and nurses, while the currency keeps falling.
+5|global|Liquidity crunch across the world's money markets forces the largest central banks to open unlimited swap lines, and the dollar surges to record highs.
+5|national|Panic buying in every supermarket as the currency falls 70% in two weeks and the government imposes emergency rationing.
+5|global|The chain of defaults that started with a single mortgage lender now threatens to bring down the global banking system.
+5|national|Central bank admits that it has no reserves left and that the national currency will be replaced by a new one within the month.
+5|global|Stock markets in 40 countries fall at the same time, the worst synchronised decline in recorded financial history.
+5|national|My salary has been frozen for two months and my savings have evaporated. Everyone I know is leaving the country.
+5|global|Sudden collapse of confidence in the world's largest stablecoin issuer triggers the default of a dozen crypto lenders and a broader credit crisis.
+5|national|Prime minister warns the country faces default within days, and the central bank says the banking sector will be shut for a week.
+5|global|Global financial crisis deepens as central banks in every major economy cut rates to zero and launch emergency asset purchases.
+5|national|Bond market closes after yields jump above 50%, and the government says it will restructure all of its debt under foreign pressure.
+5|global|Oil prices collapse by 60% as global demand falls off a cliff, and oil-exporting governments face a fiscal crisis across the Middle East and Latin America.
+5|national|Foreign exchange reserves fall to zero and the state informs the public that it is unable to pay for medicines and fuel imports.
+5|global|Stock market plunge of 18% in two weeks drags pension funds, insurers and banks into a systemic loss, and governments prepare to nationalise the industry.
+5|national|Central bank declares the country's banking system insolvent and begins a forced recapitalisation that will cost taxpayers $150 billion.
+5|global|Financial panic across the eurozone as sovereign bond spreads reach 1,500 basis points and the currency bloc faces its first break-up scenario.
+5|national|Massive bank collapse triggers a credit freeze that stops construction, trade and payroll across the economy within days.
+5|global|Global credit markets freeze as major lenders stop trading, and emergency central bank liquidity cannot stop the spread of default.
+5|national|A flood of withdrawals empties the reserves of the central bank, and the government orders all foreign exchange transactions to stop.
+5|global|A sudden global financial meltdown wipes out trillions in asset values and forces every major central bank to act at once.
+5|national|State-owned lenders close their doors and the government freezes all bank accounts over $1,000 to stop a complete collapse.
+5|global|The worst global recession since records began is confirmed, with trade down 30% and unemployment rising in every major economy.
+5|national|Currency peg abandoned, banks shut, and mass protests across the capital after the government fails to pay pensions for the second month.
+5|global|Emergency summit of finance ministers after a series of bank failures on three continents forces them to coordinate a global bailout.
+5|national|Central bank cannot keep the currency afloat, and prices double within weeks as the economy descends into hyperinflation.
+5|global|Major stock markets fall 25% over a month and trading is suspended as liquidity evaporates from the global system.
+5|national|Government confirms that the country has defaulted on all external debt, and the sovereign rating falls to the lowest level on record.
+5|global|A contagion of bank failures through the derivatives market threatens to halt payments for businesses and households across the world.
+5|national|Economic collapse: the economy shrinks 20% in a year, and the state has stopped publishing data after the central bank lost control of inflation.
+5|global|Global stock market loses $10 trillion in a week, and sovereign wealth funds across Asia and the Gulf begin selling assets to cover losses.
+5|national|Massive capital flight and a currency crisis push the government to nationalise two major banks and freeze foreign exchange for six months.
+5|global|Systemic run on global money market funds triggers a freeze in corporate credit and forces the largest central banks into unprecedented intervention.
+5|national|My store has been empty since the banks closed. Customers can't pay and suppliers won't deliver, so I am closing for good.
+5|global|World's largest economies enter simultaneous recessions after a financial crash, and the IMF warns of mass unemployment and social unrest.
+5|national|Government confirms that the bank rescue will cost 40% of GDP and says it will raise taxes on everyone earning over a modest income.
+5|global|Global bond market collapse drives yields up across all major economies, and institutions with leveraged positions default in a chain reaction.
+5|national|Stock exchange closed indefinitely after the market fell 35% in two weeks, and brokers report that many client accounts cannot be settled.
+5|global|Simultaneous bank failures in four regions trigger a global run on deposits, and governments announce blanket deposit guarantees.
+5|national|Central bank's emergency decree cuts off all foreign payments, and businesses report that they cannot buy raw materials from abroad.
+5|global|Financial system nearly collapses as the largest clearinghouse suspends operations after a default by a major member bank.
+5|national|The state's default on domestic bonds wipes out savings of millions, and the government says there is no money to repay pensioners this quarter.
+5|global|Shock wave from a sovereign default hits global markets, with equities down 15% and emerging-market currencies down by a third in a month.
+5|national|Central bank loses control of inflation as prices rise 40% in a month, and the government orders the army to guard supermarkets.
+5|global|Panic spreads through global credit markets as the default of a major insurer forces a fire sale of $500 billion of assets.
+5|national|Banks shut across the country, and the state tells citizens they can withdraw no more than a small daily sum until further notice.
+5|global|The world faces a financial crisis without precedent as central banks, governments and international lenders struggle to stop cascading failures.
+5|national|Emergency legislation nationalises the country's banks, freezes all deposits and suspends the constitutional right to withdraw cash.
+5|global|Market crash erases the gains of a decade in six weeks, with pension funds, insurers and banks reporting catastrophic losses.
+5|national|Government's default on foreign loans triggers a freeze on imports, and hospitals report shortages of basic medicines.
+5|global|Major power conflict escalates into a global economic shock, with commodity prices surging, trade routes closed and stock markets shut for the week.
+5|national|The central bank says the currency will be devalued by 50% overnight, and that the state will not honour its promises on bank deposits.
+5|global|The collapse of a leading global lender sets off a cycle of margin calls, fire sales and bank failures across the world financial system.
+5|national|Economic crisis sweeps the country as the currency loses almost all its value and the government stops paying wages across the civil service.
+5|global|Financial markets worldwide are in turmoil after an unprecedented run on the banking system leads to the closure of exchanges in several countries.
+5|national|Bank deposits frozen, cash rationed, and foreign creditors have declared the state in default, with the central bank warning of a total collapse.
+5|global|Coordinated central bank bailout fails to halt the spread of defaults, and the world economy is pitched into its first synchronised recession in decades.
+5|national|Massive social unrest follows the collapse of the currency and the bank freeze, and the government has declared a curfew in the capital.
+5|global|Global banks hit by a wave of losses from a collapse in property and derivatives markets, and regulators warn the crisis is now systemic.
+5|national|Central bank says it has spent its entire reserve of hard currency defending the peg, and the exchange rate is set free to fall.
+5|global|Stock markets close in five major economies as trading freezes after a 20% fall, and institutions report that they cannot settle trades.
+5|national|Government cuts all public spending by half and suspends pension and welfare payments, as the economy shrinks by a quarter.
+5|global|The biggest bank failure in history forces regulators to freeze deposits and triggers a global flight to cash and gold.
+5|national|Hundreds of thousands withdraw their savings in a single day, and the banking system reports that it cannot meet demand.
+5|global|Financial crisis with no clear end in sight as default cascades through global credit, insurers and central bank balance sheets.
+5|national|The sovereign has defaulted on its debts and the currency is in free fall, with food and fuel shortages spreading across the country.
+5|global|Systemic meltdown in global markets as asset prices fall, liquidity disappears and central banks warn of a depression-scale contraction.
+5|national|Central bank reveals that the banking system has lost $300 billion, and the government warns that it can no longer guarantee bank deposits.
+5|global|Stock markets in the largest economies fall 30% in a month, and trading is suspended on several exchanges as panic spreads.
+5|national|Bank collapse leaves 40% of the country's businesses without access to credit, and factories and shops close across the region.
+5|global|Coordinated default by several sovereign borrowers cripples the global bond market, and banks report losses that exceed their capital.
+5|national|Emergency state of economic crisis declared after the currency halves in value and the central bank cannot print enough notes to meet demand.
+5|global|Global recession confirmed as trade, output and jobs fall sharply across every continent, with central banks running out of tools.
+5|national|A run on the national bank drains its reserves in three days, and the government freezes every bank account until the crisis is resolved.
+5|global|Financial collapse spreads from one country's default to the whole emerging-market bond universe, and investors face losses of hundreds of billions.
+5|national|The country is in a deep depression, with banks closed, the currency collapsed and unemployment passing 25% for the first time in its history.
+5|global|Market meltdown as the world's largest bond fund suspends redemptions, forcing a sale of assets that sends prices into free fall.
+5|national|Government announces it cannot repay its domestic creditors and will convert all treasury bills into long-term bonds at a steep discount.
+5|global|Coordinated global lockdown and trade shutdown sends stock markets down 25% and triggers emergency rate cuts to zero in every major economy.
+5|national|Local banks cannot meet withdrawals and the state declares a bank holiday to prevent a complete collapse of the national payments system.
+5|global|Recession and a financial panic hit simultaneously, and the world's central banks are forced to print money on an unprecedented scale.
+5|national|Currency collapse and default leave the country unable to import fuel and medicine, and the government appeals for emergency aid from abroad.
+5|global|Financial crisis deepens as a major derivatives clearing house fails, and counterparties worldwide are left with unpaid claims of over $200 billion.
+5|national|The central bank says it will stop publishing rates and print new notes to pay for the bailout, and the currency keeps falling.
+5|global|Several banks fail in the same weekend across Europe and North America, and regulators say they are trying to prevent a systemic collapse.
+5|national|Government suspends all bank payments and forbids the export of cash, as the financial system faces a complete breakdown.
+5|global|A collapse in confidence in the global financial system sends stocks, bonds and currencies into free fall at the same time.
+5|national|Central bank freezes all lending and the state takes over the largest private lenders, but people still queue for days to withdraw money.
+5|global|Stock market falls 40% from its peak as the world's leading economies slip into a synchronised slump and unemployment soars.
+5|national|Government confirms default on its foreign bonds and announces an emergency tax on every bank account to rebuild reserves.
+5|global|Global banking crisis triggers a chain of defaults among hedge funds, insurers and sovereign wealth funds, with losses that exceed the 2008 crisis.
+5|national|Capital flight drains the national reserves, and the government has no option but to close the exchange and freeze transfers abroad.
+5|global|Emergency coordinated action by central banks fails to halt a run on money market funds, and a collapse in corporate credit follows.
+5|national|Hyperinflation, bank closures and a broken currency leave ordinary households unable to buy food, and street protests turn violent.
+5|global|Liquidity crisis spreads through the world's payment systems, and governments warn that businesses will not be able to make payroll next month.
+5|national|The collapse of the country's largest lender has left thousands of depositors without access to their savings, and the state is struggling to respond.
+5|global|A debt default in one major economy sets off a wave of bank failures worldwide and forces the IMF to call an emergency global meeting.
+5|national|Currency devalued by 70% as the government abandons the peg, and inflation is expected to exceed 100% for the year.
+5|global|Financial panic as several large insurers fail in a single week, and governments prepare to take over the pension and life insurance system.
+5|national|Sovereign default and bank failures leave the state with no ability to pay pensions, salaries or public debt, and the army is deployed to keep order.
+5|global|Crash of unprecedented speed as global equity markets lose 20% in ten sessions, and trading halts repeatedly across major exchanges.
+5|national|The central bank has run out of reserves, the currency is worthless and the state is printing notes to pay civil servants.
+5|global|World financial system under severe strain as a run on global money funds, a collapse in bank lending and widespread defaults combine.
+5|national|Government takes emergency powers to close banks, freeze foreign accounts and ration fuel after the currency falls 65%.
+5|global|Global crisis deepens as stock indices fall 30%, the dollar shortage becomes critical, and governments face the prospect of a depression.
+5|national|Mass withdrawals close the banks and force the state to impose a rationing system for cash, fuel and food across the nation.
+5|global|Global credit crunch and collapse in bond markets trigger a recession of historic depth, and governments pledge trillions in rescue funds.
+5|national|The sovereign default and currency crash have left the economy in ruins, with businesses shut and unemployment at record levels.
+5|global|A collapse in the value of the world's largest insurance and pension funds forces governments to intervene across dozens of countries.
+5|national|Central bank admits the banking system is insolvent, and the government announces a rescue plan that will require deep cuts in public services.
+5|global|Panic in global markets as a chain of defaults leads to the closure of several major banks and the freezing of cross-border payments.
+5|national|Bank holiday declared after a run that drained 40% of deposits in a week, and the currency falls to a fraction of its former value.
+5|global|World markets plunge as a major war disrupts shipping, energy and food supplies, and the global economy faces a deep and prolonged slump.
+5|national|Government admits that it will default on its bonds and cannot guarantee the savings of its citizens, and protests spread to every major city.
+5|global|Systemic crisis hits the global financial system as a major clearing bank fails, and regulators in several countries scramble to contain the damage.
+5|national|Central bank warns that without emergency foreign aid the country will run out of fuel, medicine and food imports within weeks.
+5|global|Stock markets around the world enter a freefall as investors dump assets, and central banks in the largest economies announce unlimited support.
+5|national|Economy shrinks by 30% in a year after the banking crisis and the currency collapse, and the state has no money for basic public services.
+5|global|The collapse of several large investment banks triggers a global credit freeze that brings business lending to a standstill across the world.
+5|national|Foreign creditors have seized the country's reserves, and the government announces that all exports will be paid in a new currency until further notice.
+5|global|Stock market crash erases a third of global wealth in a single quarter, and governments face widespread default on pensions and public debt.
+5|national|Bank runs and hyperinflation force the government to ban cash withdrawals, and businesses say they can no longer pay wages or suppliers.
+5|global|Sudden global collapse of asset prices sets off defaults across the world's banks, insurers and sovereign borrowers, and emergency action is under way.
+5|national|Currency peg breaks after reserves run out, and the central bank says inflation is now beyond its control and prices are rising daily.
+5|global|Unprecedented financial meltdown forces the world's central banks into emergency coordination as trade, lending and investment freeze.
+5|national|State-owned banks fail one after another, and the government says it will take control of savings accounts to cover losses.
+5|global|Massive financial shock wipes out confidence in the global system as several major lenders default and stock exchanges halt trading.
+5|national|Government declares national financial emergency as the currency collapses and default spreads from the bond market into the banking system.

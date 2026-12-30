@@ -1,0 +1,286 @@
+4|global|Coordinated sanctions on a major oil exporter cut roughly 2 million barrels a day from the market, sending Brent up 11% in a single session.
+4|national|Central bank surprises markets with a 75 basis point hike, its largest in three decades, after inflation came in at 9.1%.
+4|company|Megacap software giant warns revenue will fall short by $6 billion for the year, and the stock drags the Nasdaq down 2.8% at the open.
+4|national|Regulators seize a top-five lender after deposit outflows hit $40 billion in four days, and two rival banks fall more than 15%.
+4|global|Shipping traffic through the Red Sea halts for a week, pushing container freight rates up 60% and jolting European inflation expectations.
+4|company|Automaker recalls 4.5 million vehicles over a brake defect, sets aside $9 billion, and its parent company's bonds drop sharply.
+4|national|Finance minister announces a surprise capital-controls package that bars foreign investors from selling government bonds for 90 days.
+4|global|OPEC+ unexpectedly announces a 1.5 million barrel cut for next quarter, the deepest reduction since the pandemic, and crude jumps 8%.
+4|company|Pharma giant agrees to buy a biotech rival for $72 billion, the largest healthcare deal in a decade, and both boards back the bid.
+4|national|Sovereign rating agency cuts the country's debt two notches to junk, citing a widening deficit and a stalled IMF programme.
+4|global|A cyberattack takes down payment networks across three continents for 36 hours, and card processing volumes fall by a third.
+4|company|Chip designer cancels its flagship product after yield problems cost $4 billion, and its key suppliers in Taiwan and Korea sell off.
+4|national|The central bank's rate decision was expected to be a hold, but the governor signals two more hikes, catching bond traders off guard.
+4|global|Wheat exports from the Black Sea region stop after a naval blockade, and grain futures hit their highest level since 2008.
+4|company|Retail chain with 2,000 stores files for Chapter 11 protection with $11 billion in liabilities, and landlords and suppliers face heavy losses.
+4|national|Currency peg breaks in a single morning after reserves fall below three months of imports, and the currency loses a fifth of its value by lunch.
+4|global|Major central banks coordinate a dollar swap line expansion, but credit spreads keep widening as funding markets stay tight.
+4|company|Airline grounds half its fleet over engine inspections, cancels thousands of flights, and its bonds fall to distressed levels.
+4|national|Unemployment jumps to 6.2% from 4.8% in a single quarter, the steepest rise outside a recession, and consumer stocks sink.
+4|global|New round of export controls on advanced semiconductors extends to allied countries, with analysts estimating $80 billion of annual sales at risk.
+4|company|Telecom operator discloses an accounting error that overstated earnings by $3.5 billion, and its shares lose a third of their value in two days.
+4|national|Parliament rejects the budget, and government bond yields rise 180 basis points in a week as investors fear default.
+4|global|Floods destroy a major share of the world's cocoa crop, and chocolate makers and commodity funds scramble as futures double.
+4|company|Insurer reports a $14 billion reserve shortfall, cuts its dividend to zero, and credit default swaps on its debt spike.
+4|national|The housing regulator tightens mortgage rules overnight, and mortgage lenders lose almost a fifth of their market value by the close.
+4|global|Tensions in the Taiwan Strait lead to a partial shutdown of trade routes, and Asian equities post their worst week since 2020.
+4|company|Electric carmaker misses delivery guidance by 30% and announces a $5 billion capital raise, forcing a sell-off in battery suppliers.
+4|national|Central bank intervenes with $25 billion of reserves to defend the currency, but the move only buys two days of stability.
+4|global|A factory fire in a key semiconductor hub cuts global memory chip supply by a fifth, and PC makers warn of price increases.
+4|company|Oil major writes down $22 billion on Russian assets after a court ruling, and its dividend is cut for the first time in 25 years.
+4|national|Opposition wins a snap election on a platform of debt restructuring, and the currency falls 14% against the dollar in a day.
+4|global|Global index provider removes a major Chinese technology group from its benchmark, prompting $30 billion of forced selling.
+4|company|Bank discloses a $6 billion loss on commercial property loans, and its regional peers rally on hopes the contagion will stop.
+4|national|Inflation hits 12.4%, the highest in forty years, and the central bank says it will raise rates again next month.
+4|global|A gas pipeline sabotage cuts supply to half of Europe's industrial users, and power futures double over the weekend.
+4|company|Food giant pulls a flagship product from 40 countries over contamination, and its stock falls 17% as recall costs are estimated at $2 billion.
+4|national|Regulators ban short selling across the financial sector for 30 days after two large lenders see their shares fall 20% in a session.
+4|global|Japan's yen weakens past 160 to the dollar, forcing a rare joint intervention with the United States and Europe.
+4|company|Aerospace contractor loses a $12 billion defence contract after a court challenge, and the stock falls 22% in one session.
+4|national|Pension fund losses from a sudden bond sell-off force the government to announce emergency support worth $35 billion.
+4|global|Drought in key grain-producing regions pushes food export bans across 12 countries, and food price indices hit a record.
+4|company|Tech conglomerate's chief executive resigns amid a fraud investigation, and the company's market value drops $90 billion in three days.
+4|national|Fuel shortage spreads after refinery strikes, and petrol prices rise 35% in a month, prompting protests in the capital.
+4|global|Rating agencies warn that a potential default by a large emerging economy could spread to bank lenders in Europe and Asia.
+4|company|Logistics firm suspends service on its main European hub after a labour dispute, delaying $60 billion in goods and hitting retailers.
+4|national|Central bank cuts rates by 100 basis points at an emergency meeting after a sudden drop in lending across the banking sector.
+4|global|Coordinated cyber sabotage hits three major power grids in one week, and utilities across Europe announce emergency supply planning.
+4|company|Drugmaker's blockbuster trial fails in late-stage testing, wiping $40 billion off the market value of the company and cutting biotech indices.
+4|national|Government announces a windfall tax on banks of 40% on profits, and bank shares fall 12% in the session.
+4|global|Panic over a bond market rout in Europe sends US Treasury yields down 50 basis points in a day as investors flee to safe assets.
+4|company|Steelmaker announces closure of three plants with 12,000 job losses, and regional government bonds are downgraded.
+4|national|Election results trigger a 9% drop in the stock market, and bond yields spike, forcing the finance ministry to hold an emergency briefing.
+4|global|A fresh outbreak of livestock disease closes export markets for beef and dairy in five continents, and commodity prices surge.
+4|company|Retailer's holiday sales fall 18% below guidance, and suppliers report a $3 billion hole in receivables after the update.
+4|national|Central bank warns of a credit squeeze as lenders halt new mortgage approvals, and property developers see their shares plunge 25%.
+4|global|Freight insurance rates double after a missile strike on a tanker in the Gulf, forcing oil refiners to reroute cargoes.
+4|company|Software company's accounts are under review after $8 billion of revenue is found to be unsupported, and its auditor resigns.
+4|national|Policy rate goes unchanged, but the bank's language shifts sharply toward tightening, and the yield curve inverts by 60 basis points.
+4|global|Nickel and lithium prices double in a week after a mining export ban, and battery makers warn of output cuts.
+4|company|Chipmaker's largest customer cancels $15 billion of orders, and the company slashes its annual forecast by 30 percent.
+4|national|Government ends fuel subsidies overnight, and petrol prices triple, triggering a general strike and a 10% fall in the blue-chip index.
+4|global|A tariff war escalates as two of the largest economies impose 50% duties on each other's goods, and global trade forecasts are cut.
+4|company|Bank's trading desk loses $6 billion on a bet that went wrong, and the regulator opens an inquiry into its risk controls.
+4|national|Crude exports from the country stop after a pipeline explosion, cutting 800,000 barrels a day from world supply.
+4|global|Insurers pull cover from ships transiting a chokepoint strait, and container rates rise to levels not seen since 2021.
+4|company|Media company's flagship channel is shut down after a legal ruling, costing $4 billion in future revenue and sending its shares lower.
+4|national|Budget deficit reaches 14% of GDP, prompting ratings downgrades and a sell-off in the country's bonds that drives yields to 18%.
+4|global|Heatwave cuts power output at nuclear plants across Europe, and electricity prices hit an all-time high on the day-ahead market.
+4|company|Pharmacy chain announces it will close 1,100 stores after a $5 billion impairment, and its bonds trade at distressed levels.
+4|national|Currency intervention fails as reserves drain by $10 billion in a week, and the central bank imposes emergency foreign exchange rules.
+4|global|A sudden collapse in the copper price forces miners in three countries to halt output, and sovereign funds reassess their exposure.
+4|company|Credit card issuer reports a surge in defaults, sets aside $7 billion for losses, and its securitised debt is marked down by investors.
+4|national|Central bank discloses that two regional lenders are under capital review, prompting a 14% fall in the banking index.
+4|global|The World Bank warns that a sovereign default cluster in emerging markets is likely, lifting spreads on dozens of bonds.
+4|company|Semiconductor fab delay costs the chip designer $2.4 billion and cuts its order book in half, sending suppliers lower.
+4|national|Export ban on rare earth minerals sends prices up 40% in two weeks, and defence and electronics stocks retreat.
+4|global|Wildfires burn through a major timber region and shut two paper mills, and pulp prices hit a five-year high.
+4|company|Bankrupt airline's creditors agree to a $9 billion restructuring, leaving aircraft lessors with heavy write-downs.
+4|national|Central bank orders lenders to hold extra capital after a series of fraud cases, and bank shares lose a sixth of their value.
+4|global|Bond market liquidity dries up across emerging markets, and spreads widen by 400 basis points in ten sessions.
+4|company|Videogame publisher loses its biggest title after a rival buys the rights for $18 billion, and the stock falls 28%.
+4|national|Government freezes bank withdrawals above a set limit for two weeks, and the currency falls to a record low.
+4|global|Shock tariff announcement triggers the largest one-day fall in global shipping stocks in a decade.
+4|company|Pharmacy benefit manager faces a $10 billion settlement, and insurers that share its contracts drop more than 15%.
+4|national|Unexpected reserve shortfall forces a one-time dividend freeze at the sovereign wealth fund, and its foreign holdings are reviewed.
+4|global|Bank of Japan ends its long-standing yield curve policy in a surprise move, and global bond yields rise sharply across three continents.
+4|company|Grocery distributor's largest supplier goes bankrupt, leaving $6 billion of unpaid invoices across the food sector.
+4|national|Election of a new prime minister brings a surprise plan to leave a customs union, and the currency drops 12% in two sessions.
+4|global|Earthquake strikes an industrial region supplying half the world's auto semiconductors, and car production halts in four countries.
+4|company|Retail giant's private equity buyer pulls out of a $45 billion takeover, and the target falls 30%.
+4|national|Central bank raises reserve requirements for all banks by five percentage points, freezing lending across the economy.
+4|global|A string of cyber attacks on hospitals and banks across the region prompts an emergency summit of finance ministers.
+4|company|Energy utility's nuclear plant is shut after a safety failure, cutting 15% of national generation and driving power prices up.
+4|national|Unemployment rises by 400,000 in one month, and the government announces emergency cash support for 5 million households.
+4|global|Central banks across emerging markets raise rates together after a dollar surge, and equities in 20 countries close lower.
+4|company|Telecom group's chief financial officer admits a $4 billion overstatement of subscriber numbers, and the company's bonds are downgraded.
+4|national|Court halts the country's largest privatisation, and the stock market loses $50 billion in market capitalisation in a day.
+4|global|Surprise OPEC walkout reignites price war fears, and oil futures swing 6% within minutes of the announcement.
+4|company|Bank announces a $3 billion capital raise after a warning on loan losses, and its share price falls 25% on the news.
+4|national|Crop failure and export bans push food inflation to 30%, forcing the central bank into an emergency rate increase of 300 basis points.
+4|global|Global bond funds record their biggest weekly outflow in history as investors rush from emerging-market debt.
+4|company|Aircraft maker's new jet is grounded worldwide after a structural failure, and 800 orders are placed on hold.
+4|national|Government takes a 40% stake in the country's largest insurer after a capital shortfall, and the shares fall 20% before the announcement.
+4|global|Ocean shipping disruption at the Panama Canal cuts transit by half for three months, adding $200 billion to global trade costs.
+4|company|Oil refiner's margins collapse after a fire, cutting 20% of regional fuel supply and leaving $5 billion of hedges in the red.
+4|national|Central bank reveals a surprise increase in its inflation target, causing government yields to surge and the currency to drop.
+4|global|Mass layoffs at tech giants across three countries cut 150,000 jobs in a quarter and drag the broader index lower.
+4|company|Electric utility faces $11 billion of wildfire liabilities after a court ruling, and its credit rating is cut to junk.
+4|national|Industrial output falls 9% in a month after a power crisis, and the central bank warns of a recession in the coming quarter.
+4|global|Credit markets seize as a large shadow lender defaults on $20 billion of repo funding, and overnight rates spike to 25%.
+4|company|Drugmaker's manufacturing plant fails inspection and a product shortage hits hospitals nationwide, costing $3 billion in lost sales.
+4|national|Currency board abandons its peg after reserves dwindle, and the exchange rate falls 30% in the first session.
+4|global|Commodities slump as a demand shock from a major importer halts purchases, and metal and energy producers see bond spreads widen.
+4|company|Holding company discloses an $8 billion loss on its cryptocurrency lending unit, and lenders sell its bonds.
+4|national|Regional banks in the country post a combined $18 billion loss after a sharp drop in commercial property values.
+4|global|Global trade forecast is cut by 2 percentage points after a sudden freeze in cross-border payments between two blocs.
+4|company|Automotive supplier loses its largest contract, a $7 billion order, and its main lenders begin debt renegotiation.
+4|national|Opposition leader is arrested on corruption charges, and the currency falls 9% while the stock exchange halts trading for an hour.
+4|global|Rare disease outbreak among cattle in Europe and South America causes the largest meat export ban in a decade.
+4|company|Insurance group reports $5 billion of catastrophe claims from a single storm, and reinsurance prices surge 40%.
+4|national|Finance ministry admits the budget gap is twice the official number, and government bonds sell off in a wave.
+4|global|Shipping strike halts all container traffic at the three largest ports on the west coast, and retailers warn of empty shelves.
+4|company|Media group's advertising revenue falls by a third after a boycott, and it cuts $2 billion from its forecast.
+4|national|Central bank surprises with an unscheduled rate hike of 100 basis points after its currency fell to a new record.
+4|global|Credit ratings of several large banks are cut by one notch each, and the sector index falls 10% over two days.
+4|company|Logistics company's chief executive is removed after $4 billion of revenue is found to be double counted, and creditors demand repayment.
+4|national|Mortgage defaults rise to 8%, a level not seen since the last crisis, and the housing finance agency suspends new lending.
+4|global|Demand for safe-haven gold pushes the metal up 15% in a month, while the dollar index falls and bond markets sell off.
+4|company|Retailer's bankruptcy threatens $6 billion of commercial paper held by money market funds, and regulators meet overnight.
+4|national|Power grid failure cuts electricity to 30 million people, and factories shut for a week, costing the economy $8 billion.
+4|global|Two of the world's largest chipmakers stop shipments to a major region, and global electronics output is forecast to shrink in the quarter.
+4|company|Energy company faces a $15 billion claim after a pipeline spill, and its bonds drop to levels that signal default risk.
+4|national|Central bank adds $30 billion in liquidity to stop a run on money market funds, but the currency keeps falling.
+4|global|The collapse of a major stablecoin issuer hits crypto lenders and sends risk assets across markets lower.
+4|company|Fashion retailer's supplier network is hit by a labour strike, delaying $3 billion of orders and cutting the holiday forecast.
+4|national|Tax authority announces a surprise levy of 25% on foreign-owned banks, and US and European lenders suffer a 9% drop.
+4|global|Global semiconductor shortage returns after a fire at a Japanese plant, and auto production schedules are cut across Asia and Europe.
+4|company|Insurer's reserve review finds a $10 billion gap, and the chief actuary resigns as the stock falls 20% in one day.
+4|national|Central bank freezes the sale of government bonds to foreign investors, and emerging-market funds report heavy losses.
+4|global|A court ruling blocks a major trade pact, and shipping and importers see billions in contracts put on hold.
+4|company|Pharmaceutical company settles a product liability suit for $6 billion, and analysts expect a credit downgrade.
+4|national|Central bank posts its biggest monthly reserve loss in history as it defends the currency against a surge in capital outflows.
+4|global|A sudden sovereign default in one emerging economy triggers a 12% fall in the MSCI Emerging Markets index.
+4|company|Cloud provider suffers a multi-day outage that disrupts $25 billion of online commerce, and its shares fall 11%.
+4|national|Government orders a halt to dividend payments by state-owned banks, and the bank index falls 13% in two sessions.
+4|global|Unexpected drop in global shipping volumes and a glut of container capacity causes a 40% slide in freight futures.
+4|company|Aerospace group reports a $9 billion write-down on defence programmes, and analysts cut their price targets across the sector.
+4|national|Floods shut the main port and two refineries, cutting 1.2 million barrels a day of fuel, and the country imports emergency supplies.
+4|global|Rival central banks cut rates in a coordinated move after a sudden tightening in global dollar funding markets.
+4|company|Car rental giant is hit by $4 billion in fleet write-downs after used-car prices collapse, and its bonds trade down 10 points.
+4|national|Central bank cuts its growth forecast from 3% to negative 1% and warns of a credit freeze for small firms.
+4|global|Export restrictions on fertiliser halt planting plans across South Asia, and agricultural commodity indices jump 20%.
+4|company|Technology company's founder sells $10 billion of stock in a single week, and governance concerns send the shares down 14%.
+4|national|Sovereign wealth fund halts investments after a loss of $30 billion, and the country's bond market sees record outflows.
+4|global|Major pharmaceutical supply chains are cut by a trade ban on active ingredients from two countries, and drug prices spike in importing nations.
+4|company|Bakery and food manufacturer loses its biggest retail contract worth $2 billion, and the company's bank covenants are breached.
+4|national|Government announces that it will restructure $50 billion of domestic debt, and bank holdings of government bonds are marked down sharply.
+4|global|Surprise surge in global inflation to 8% prompts the world's major central banks to signal faster tightening, and equity valuations fall sharply.
+4|company|Mining company suspends its flagship project after a dam collapse, cutting 10% of global copper supply and sending miners lower.
+4|national|Stock exchange suspends short-selling and trading in two large banks after an unexplained 25% drop in their share prices.
+4|global|New sanctions on a large banking system cut off payments for dozens of exporters, and currency markets in three regions reprice sharply.
+4|company|Industrial conglomerate reports a $5 billion asbestos liability, and its shares fall 15% after the court filing.
+4|national|Inflation surprises to the upside at 7.8%, and the central bank hints at a 75 basis point move, sending the yield curve to new highs.
+4|global|Tanker attacks in the Gulf of Oman push crude freight costs up 80%, and refiners in Asia warn of cuts.
+4|company|Hedge fund with $30 billion of assets suspends redemptions after a margin call, and its prime brokers face large losses.
+4|national|Central bank surprise: a 50 basis point cut in an effort to revive a shrinking credit market, which investors read as a sign of deeper trouble.
+4|global|Global steel output falls 12% after coal shortages hit mills in Asia and Europe, lifting steel prices and hurting automakers.
+4|company|Logistics and courier group's data breach exposes records of 80 million customers, and fines could reach $5 billion.
+4|national|Government confirms it will miss a $2 billion bond repayment, and the country's sovereign spreads reach 2,000 basis points.
+4|global|Surprise tightening by the Federal Reserve and an oil price spike together trigger a 7% fall in global equities in a week.
+4|company|Retail chain's supplier financing programme collapses, leaving $3 billion of unpaid bills and a 40% fall in the stock.
+4|national|Currency crisis deepens as the central bank exhausts half its reserves in a month, and importers struggle to pay for fuel.
+4|global|Two major insurance groups announce heavy losses on life policies, and the sector index falls 9% in a day.
+4|company|Oil services company loses its largest rig contract worth $6 billion after a court ruling, and its bondholders seek restructuring.
+4|national|Export earnings collapse 35% after a drop in commodity prices, and the government asks the IMF for emergency funding.
+4|global|Panic over a sovereign debt default spreads through emerging-market banks, and cross-border lending falls by $100 billion in a quarter.
+4|company|Food delivery platform's merger with a rival falls apart at $18 billion, and both companies lose more than a fifth of their value.
+4|national|Political crisis halts parliament for a month, and government bond yields jump 200 basis points as ratings agencies place the country on review.
+4|global|Container rates fall to half their peak, and shipping lines report $10 billion of losses as demand drops sharply.
+4|company|Biotech firm's failed drug trial wipes $12 billion of value and leaves two lenders exposed to a $4 billion loan.
+4|national|Central bank cuts the policy rate to zero as the economy shrinks 6% in a quarter, but the currency falls further.
+4|global|Heavy rain floods the world's largest rice-growing region, and rice export prices rise 25% in two weeks.
+4|company|Paper and packaging group announces $4 billion in cuts and plant closures, and its investment-grade rating is cut to junk.
+4|national|Government steps in to guarantee $60 billion of bank deposits after two large lenders report a surge in withdrawals.
+4|global|Military escalation along a key border halts gas flows to Europe, and benchmark gas prices quadruple in a week.
+4|company|Chip equipment maker warns that export licence delays will cost $3 billion in revenue this year, and suppliers lose their biggest order.
+4|national|Court overturns a $20 billion privatisation, and the government faces a refund claim that could hit the sovereign budget.
+4|global|Commodity trader reports a $5 billion loss on forward contracts after prices reverse, and two lenders review their credit lines.
+4|company|Cable company is hit by a $7 billion fine over pricing practices, and its shares lose 19% in the first session after the decision.
+4|national|Central bank warns that the banking sector needs $40 billion of new capital, and the finance ministry says it will not provide it.
+4|global|Port strikes across Europe stall $30 billion of cargo for two weeks, and retailers begin rationing goods.
+4|company|E-commerce platform's share price falls 30% after the regulator orders it to split its logistics business, costing $8 billion in value.
+4|national|Central bank raises rates by 150 basis points in a single meeting after inflation jumps to 11%, the most aggressive move in a decade.
+4|global|Global bond market liquidity freezes as a major dealer exits the market, and volatility in government bonds hits its highest level since 2020.
+4|company|Pharmacy chain's wholesale supplier defaults on $1.5 billion of obligations, and the chain's own shares fall 18%.
+4|national|Government freezes import licences for consumer goods, and retailers warn of shortages within weeks.
+4|global|Insurance and reinsurance losses from a string of hurricanes reach $60 billion, and catastrophe bond prices fall sharply.
+4|company|Plane lessor loses $6 billion of leases after its airline clients default, and its debt is put on negative outlook.
+4|national|Currency falls 25% after the central bank cuts reserve requirements, and inflation expectations jump to 15%.
+4|global|Price controls on energy across Europe are extended, and power utilities report $40 billion of losses on hedges.
+4|company|Software maker's acquisition of a rival collapses after regulators block the $20 billion deal, and the target's shares fall 24%.
+4|national|Tax revenue falls 18% in a quarter and the treasury issues emergency bonds, pushing yields to the highest level since 2008.
+4|global|Unexpected drop in Chinese property sales forces developers to default on $25 billion of offshore bonds, and Asian credit spreads widen.
+4|company|Engineering group's large infrastructure project is cancelled, costing $3 billion in write-offs and triggering a downgrade.
+4|national|Government says it will delay all civil service salaries after tax receipts fall, and consumer spending drops sharply.
+4|global|Crude oil futures fall 9% as storage tanks reach capacity, and producers slash output plans for the next two quarters.
+4|company|Retail property owner suspends dividends after $5 billion of tenant defaults, and its shares trade at a 40% discount to book value.
+4|national|Central bank announces a surprise move to cap lending rates, and banks report a sharp drop in profits and deposit inflows.
+4|global|Cross-border payment systems suspend transfers between two major regions after a cyber incident, and trade finance is blocked for a week.
+4|company|Electric carmaker's battery supplier halts shipments over unpaid bills of $4 billion, and assembly lines in three countries stop.
+4|national|Unexpected fiscal deficit of 9% of GDP prompts a rating outlook cut, and the currency posts its worst monthly loss in 20 years.
+4|global|Surprise export ban on refined fuel by a major exporter pushes diesel prices 30% higher across Africa and South Asia.
+4|company|Hospital operator's debt covenant breach triggers $9 billion in accelerated repayments, and its bonds fall below 50 cents on the dollar.
+4|national|Central bank's governor resigns after a policy disagreement, and the currency falls 6% and bond yields jump 90 basis points.
+4|global|Shipping alliances cancel 40% of transpacific sailings after a sudden drop in demand, and freight indices fall to pre-pandemic levels.
+4|company|Brewer loses distribution rights in two major markets, costing $5 billion in annual sales, and its stock falls 21%.
+4|national|Government reveals a $30 billion hole in pension funding, and bond investors demand higher yields for new issues.
+4|global|Central banks in three large economies signal a pause in tightening, but a surprise surge in unemployment keeps recession fears alive.
+4|company|Mortgage lender's warehouse credit lines are pulled by banks, forcing it to sell $8 billion of loans at a steep discount.
+4|national|Rare earths shortage shuts down the country's wind turbine production, and clean-energy stocks fall 12% over two sessions.
+4|global|Gas and power prices in Europe jump 150% after storage levels fall to record lows, and energy-intensive industries curtail output.
+4|company|Retail chain's distribution centre fire delays $2 billion of goods, and the company's bank group tightens its credit lines.
+4|national|Currency peg is widened in an emergency move, but the central bank's reserves fall to two months of imports.
+4|global|Global semiconductor equipment orders drop by a third after a wave of export restrictions, dragging suppliers lower.
+4|company|Pharmaceutical company's largest product faces generic competition, and analysts cut the company's revenue outlook by $10 billion.
+4|national|Central bank freezes credit card limits across the banking system after a surge in defaults, and consumer lending drops sharply.
+4|global|Commodity-linked currencies sell off as Chinese imports fall 20%, and mining stocks worldwide lose a quarter of their value.
+4|company|Holding company's credit rating is cut to junk after a $6 billion write-down on its property portfolio.
+4|national|Central bank says that a rate cut is off the table and hints at more tightening, and stocks fall 7% in the week after the statement.
+4|global|Sanctions on a major commodity exporter lead to a 30% spike in aluminium prices, and automakers and builders warn of higher costs.
+4|company|Chemical producer shuts its largest plant after an explosion, cutting $4 billion in annual revenue and threatening supply contracts.
+4|national|Government orders state banks to lend to failing firms, and sovereign bond spreads widen by 350 basis points.
+4|global|A sudden collapse in global trade volumes sends shipping equities down 25% and drags transport stocks across continents.
+4|company|Retail bank's core system fails for four days, and regulators fine it $2 billion while its deposits drop by $15 billion.
+4|national|Central bank tightens rules on foreign-currency loans, and the bank index falls 11% as analysts warn of mass defaults.
+4|global|Shock inflation print of 9% in the largest economy lifts bond yields worldwide, and emerging-market currencies fall to multi-year lows.
+4|company|Airline alliance fails to close a $15 billion merger after a regulator's veto, and the target's shares fall 18%.
+4|national|Export volumes of the country's main commodity halve after a port closure, and the currency loses 15% against the dollar.
+4|global|Global dollar funding squeeze deepens, and cross-currency basis swaps reach levels seen only during the banking crisis.
+4|company|Retailer's private-label credit card partner walks away from $5 billion of receivables, and the company warns of a liquidity shortfall.
+4|national|Government suspends a major bank's operations after a fraud investigation, and depositors rush to withdraw $10 billion in a day.
+4|global|Trade ministers from several large economies meet in emergency session after a sharp fall in shipments, and tariffs on key goods are threatened.
+4|company|Chipmaker's plant in a key region is seized by authorities, costing $6 billion in assets and triggering a 16% fall in the stock.
+4|national|Central bank raises the reserve requirement for foreign deposits, and the currency rallies while equities drop sharply.
+4|global|Heavy snowfall shuts major European rail and road networks for a week, and industrial production falls 4% in the region.
+4|company|Electric utility's regulator orders a $3 billion rate refund, and the company's bonds are placed on negative watch.
+4|national|Central bank sells $12 billion of gold to defend the currency, the largest sale in its history.
+4|global|Global bank lending to emerging markets shrinks by $150 billion as lenders reduce exposure after a sovereign default.
+4|company|Pharmaceutical distributor fails to meet loan covenants after a fraud at a subsidiary, and lenders take control of $8 billion of inventory.
+4|national|The central bank reveals that three large insurers hold $20 billion of bonds that are now worth far less, and regulators plan an emergency review.
+4|global|Surge in global food prices after a drought in the largest grain-exporting region pushes the FAO index to a record high.
+4|company|Automaker halts production in two countries after a semiconductor shortage, and its supply chain suppliers warn of $5 billion in lost orders.
+4|national|Pension fund suspends payouts for a quarter after a bond rout, and households face a sudden fall in retirement income.
+4|global|Oil and gas companies announce coordinated capital spending cuts of $60 billion as prices fall sharply.
+4|company|Insurance broker is hit by a $4 billion fraud claim, and its shares fall 26% amid calls for an audit.
+4|national|Central bank freezes deposit withdrawals at two cooperative banks, and the government promises to cover losses within a week.
+4|global|Two large central banks coordinate emergency liquidity lines, but a fall in emerging-market equities continues for a fourth week.
+4|company|Retail property group defaults on a $2 billion bond, and holders of its commercial mortgage-backed securities mark the bonds down by 40%.
+4|national|Government announces a surprise 30% tax on luxury imports, and foreign automakers lose a fifth of their sales overnight.
+4|global|Unexpected halt in Asian chip production after a typhoon hits three plants, and PC and phone makers cut forecasts by 10%.
+4|company|Steel group announces $5 billion of impairments and suspends its dividend, and lenders demand more collateral.
+4|national|Central bank warns that the country's largest lender has breached capital rules, and its shares are suspended for the day.
+4|global|Currency swap lines run dry as dollar funding costs jump, and banks in emerging markets report a squeeze on short-term credit.
+4|company|Retail giant's chief executive is replaced after a $7 billion inventory write-down, and the stock falls 17% in a week.
+4|national|Central bank reports that its gold reserves fell by a third in six months as it tried to stabilise the currency.
+4|global|Global shipping rates surge after a canal blockage stalls $100 billion of trade for six days.
+4|company|Software company's large customer walks away from a $9 billion contract after a security breach, and the stock falls 20%.
+4|national|Parliament votes to nationalise a major energy firm, and its bonds lose 40% of their value on the vote.
+4|global|Sharp rise in global bond yields as a major central bank unexpectedly ends bond purchases, and mortgage rates rise across Europe.
+4|company|Packaging group's failed acquisition leaves a $3 billion bridge loan unpaid, and lenders seek to take control of the company.
+4|national|Unemployment jumps to 9% after a wave of factory closures, and the government announces a $20 billion rescue package for regional banks.
+4|global|Emerging market debt fund suspends withdrawals after losses of $5 billion on sovereign bonds, and investors seek to redeem $10 billion.
+4|company|Oil and gas company reports a $10 billion reserves write-down after a revision of its long-term price forecast, and its rating outlook is cut.
+4|national|Central bank hints at a currency peg review after a $25 billion reserve drain, and traders bet heavily on devaluation.
+4|global|Major automakers cut 500,000 vehicles from annual production plans after a supply shock from Southeast Asia, and parts makers see orders drop.
+4|company|Retail bank's loan book shows a $5 billion rise in bad debts, and its share price falls 19% as analysts downgrade earnings.
+4|national|Government raises the minimum reserve ratio for all banks, and lending falls by $30 billion in the following month.
+4|global|Missile strike on a major refinery cuts 1 million barrels a day of product exports, and diesel prices surge across Europe.
+4|company|Logistics firm's merger is blocked by regulators, and a $6 billion break fee leaves the company with a severe cash shortfall.
+4|national|Opposition party wins a majority on a platform of default and currency reform, and bonds sell off as the currency falls 18%.
+4|global|Global equities fall 6% in two sessions after a surprise rate hike by the world's largest central bank, and volatility indices spike.
+4|company|Health insurer's claims payments delayed by a system failure cost $4 billion in cash flow, and the stock falls 16%.
+4|national|Central bank tells lenders to halt new home loans until capital ratios recover, and property shares fall 22%.
+4|global|Heatwave in the Mississippi basin halts barge traffic, and grain and fuel shipments to Gulf ports face weeks of delays.
+4|company|Chip company's CEO resigns after a $5 billion accounting error is discovered, and its bonds trade at a steep discount.
+4|national|Currency crisis forces the government to impose capital controls, and foreign investors face a 60-day lockup on repatriating profits.

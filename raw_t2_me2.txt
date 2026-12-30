@@ -1,0 +1,134 @@
+2|company|Grocery chain reports same-store sales up 1.2% in line with analyst expectations, and management reiterates its full-year outlook.
+2|company|Small software firm launches a new dashboard feature for accountants, with a free trial available through the end of the month.
+2|local|Regional hardware store with three branches is closing its oldest location next March, citing lease costs, and staff will be offered transfers.
+2|national|Retail sales rose 0.3% last month, in line with the consensus forecast of 0.3%, while the prior month was revised slightly lower.
+2|company|Mid-sized apparel brand says its quarterly revenue was 4% higher than last year, helped by stronger online orders in the holiday season.
+2|company|Biotech company announces a small Phase 1 trial for a skin treatment and says data will come in the second half of next year.
+2|local|Bakery supplier on the north side of town will stop delivering to three cafes after its van was written off in an accident, owners say.
+2|national|Consumer confidence index dips to 101.2 from 102.5, a modest decline that matched what economists had penciled in for the month.
+2|company|Regional airline adds two new routes from its hub next summer, with fares starting at $89 one way on launch.
+2|company|Small-cap mining company reports exploration results from a gold property in Ontario, with assays slightly lower than the prior drilling round.
+2|local|Shopping centre on the edge of the city will refurbish its food court next spring, with three new restaurants confirmed.
+2|national|Industrial production edged up 0.1% in the month, a result close to consensus and in line with what the statistics office had flagged.
+2|company|Food packaging maker wins a three-year contract with a regional dairy, worth roughly $40 million over the term.
+2|company|Restaurant chain says same-store traffic was flat in the quarter, and the company expects a modest uptick after a menu refresh.
+2|local|Family-owned printing business in the valley is shutting down after 42 years, with the owner citing the cost of replacing its presses.
+2|company|Electronics retailer announces a quarterly dividend of 12 cents per share, unchanged from the previous payout and in line with expectations.
+2|national|Housing starts came in at 1.31 million, slightly ahead of the 1.29 million forecast, though the previous month was revised down.
+2|company|Logistics provider wins a county contract to run waste collection routes for two years, a deal worth about $12 million a year.
+2|company|Software-as-a-service firm reports quarterly revenue of $48 million, up 18%, slightly above consensus, and raises the low end of guidance.
+2|local|Regional utility will replace 40 miles of old water pipes over the next decade, a project funded by existing rate revenue.
+2|company|Small pharmacy chain announces a partnership with a local clinic to offer flu shots, with a rollout in twelve stores this month.
+2|national|Trade balance narrowed slightly to a deficit of $4.1 billion, close to the forecast and driven by a small rise in exports.
+2|company|Jewellery company reports results in line with estimates, with a flat outlook for the rest of the year and no change to guidance.
+2|local|Shipyard in the port town will close one of its two dry docks for six months for maintenance, affecting about 80 jobs temporarily.
+2|company|Semiconductor equipment maker announces a $300 million share buyback, a routine move that the board has used every year since 2019.
+2|company|Cosmetics brand launches a new lipstick line in twelve shades, with the first batch sold out online within two days.
+2|national|Core inflation came in at 2.4%, matching forecasts, and the statistics office said the figure was consistent with recent trends.
+2|company|Regional bank reports a small drop in net interest income but says its loan growth was stronger than last quarter.
+2|company|Toy company names a new head of marketing, a longtime executive from a consumer goods group, effective next January.
+2|local|Dairy cooperative in the county says milk prices to farmers will be unchanged next month, following the regional pricing agreement.
+2|national|Factory orders rose 0.5%, a modest gain that was roughly in line with expectations and not seen as a turning point.
+2|company|Clothing retailer opens its first store in a neighbouring city and reports strong footfall in its first weekend of trading.
+2|company|Solar panel installer says it has hired 60 new staff to meet demand in two counties, with training starting next month.
+2|local|Local brewery expands its taproom and adds a second bottling line, adding about 15 jobs, the owners said in a statement.
+2|company|Small-cap drone maker says its new delivery model passed its first round of safety tests, with full certification expected next year.
+2|national|Unemployment claims rose by 6,000 to 221,000, close to the expected level, while continuing claims were unchanged.
+2|company|Packaging group confirms its quarterly outlook, with earnings in line with analyst forecasts and no surprises in the segment breakdown.
+2|company|Coffee chain signs a deal with a regional supplier to source beans from a cooperative, a move it says will be rolled out gradually.
+2|local|County library system gets a state grant of $200,000 to upgrade its computers and add a digital lending service for ebooks.
+2|company|Dental products maker reports a modest 2% increase in sales and says cost savings will help offset a weaker European market.
+2|national|Retail inventories rose 0.2%, in line with expectations, and the report showed little change in wholesale margins.
+2|company|Department store operator says it will close two mid-sized stores in the spring as part of a planned footprint review.
+2|company|Logistics company completes the sale of an older warehouse for $18 million, a transaction that will not change its earnings guidance.
+2|local|Farm equipment dealer in the county reports stable orders this season, with demand for used tractors slightly higher than last year.
+2|national|Pending home sales slipped 0.4%, a small move that economists had expected after the previous month's gain.
+2|company|Video streaming service adds a new cooking series to its catalogue, with a launch date set for early next year.
+2|company|Specialty chemicals company names a chief sustainability officer, a role it created in response to customer requests.
+2|local|Harbour authority approves a $2.5 million dredging contract for the marina, with work expected to run through the winter.
+2|company|Hotel group reports occupancy of 71% in the quarter, slightly below last year, and says its rates were stable.
+2|national|Import prices were flat in the month, a result matching forecasts and consistent with a steady currency.
+2|company|Electric scooter company reports 15% more rides than last year, and says its fleet in three cities will grow by 500 vehicles.
+2|company|Small regional airline posts a modest loss for the quarter, in line with its usual seasonal pattern, and keeps its fleet plan unchanged.
+2|local|Plastics recycler in the industrial estate is expanding its shift pattern, adding 20 part-time jobs over the next two months.
+2|company|Medical device company wins FDA clearance for a small monitoring device, and expects a limited launch in the first half of next year.
+2|national|Export prices were unchanged in the month, a result close to expectations and consistent with recent stability in commodity prices.
+2|company|Footwear brand reports a slight dip in its store sales but says its online channel grew by 9% in the quarter.
+2|company|Engineering firm wins a contract to upgrade a bridge in the region, a $30 million job that was already in its backlog.
+2|local|Town council approves a small increase in parking fees for the downtown car park, effective from the start of the new year.
+2|company|Restaurant supplier announces a new distribution centre in the south, a project that will add about 150 roles over two years.
+2|national|Services sector grew at a slightly slower pace this month, in line with forecasts and with no sign of a major change in momentum.
+2|company|Fitness equipment maker says its holiday sales were higher than last year, with the new rowing machine selling especially well.
+2|company|Insurance group announces a small acquisition of a local broker, a deal of about $15 million that will add 30 advisers.
+2|local|Regional hospital's laundry service will be outsourced to a private provider, with staff offered roles at the new company.
+2|national|Business investment rose 0.8% in the quarter, a little above the forecast of 0.6%, and mostly came from equipment spending.
+2|company|Toy maker's chief financial officer resigns to join a private company, with the search for a replacement under way.
+2|company|Retail app adds a loyalty programme with cashback on grocery purchases, rolling out to users across three countries next month.
+2|local|Regional tourism board reports that hotel bookings for the spring season are up 5% on last year, ahead of its target.
+2|company|Small-cap bakery group announces a new plant in the north, with production expected to start in the second quarter.
+2|national|Wholesale sales slipped 0.2% after a strong run, a move that the statistics office described as normal month-to-month noise.
+2|company|Accounting software firm releases its annual user survey, showing a rise in small-business adoption of cloud tools.
+2|company|Clothing wholesaler renews its credit facility with its regional bank for another two years, on terms similar to before.
+2|local|City council postpones a decision on a new sports centre, saying it needs more time to review the cost estimates.
+2|national|Retail sales for the holiday period were close to forecast, with online shopping gaining share and stores little changed.
+2|company|Fast food chain tests a new breakfast item in 50 outlets, a routine trial that the company runs several times a year.
+2|company|Regional telecom provider expands its fibre network into two suburbs, with installation starting next month and no change to pricing.
+2|local|Port authority reports that container volumes were slightly lower than last year, mainly due to routine maintenance on one berth.
+2|company|Biscuit company switches its main packaging supplier to a local firm, a move it says will save a small amount each year.
+2|company|Logistics app raises $12 million in a Series A funding round led by a regional venture fund, and plans to hire 40 engineers.
+2|national|Manufacturing confidence eased slightly to 49.8, close to the forecast, and firms reported stable order books.
+2|company|Health supplement brand launches a new vitamin range in two markets, with a modest marketing budget and no new capital.
+2|local|A family-run hardware shop on the high street is shutting its doors after 60 years, but the owners will keep the building as a lettings office.
+2|company|Software firm names a new chief product officer from a rival, a routine leadership change as it prepares for next year's launch.
+2|national|Mortgage approvals rose to 62,000 from 60,500, a result slightly stronger than expected but well within normal monthly ranges.
+2|company|Consumer goods firm confirms it will sell a small regional brand for $25 million, a deal already flagged in its strategy update.
+2|local|Shopfront owners on Market Street have agreed to a joint sign-replacement scheme funded by the council, starting in January.
+2|company|Engineering contractor reports a backlog of $900 million, flat on the prior quarter, and says it is comfortable with its current pipeline.
+2|national|Wage growth eased to 4.1% from 4.2%, a result close to the forecast and in line with the labour market's recent cooling.
+2|company|Cafe franchise opens its 50th location in the north, with a press event and free coffee for the first 200 customers.
+2|company|Paper company says demand for its packaging has held steady, with price changes offset by lower freight costs.
+2|local|Regional airport reports a small rise in passenger numbers, and says it will add a second baggage claim belt next spring.
+2|company|Medical lab chain raises its quarterly dividend by one cent, a modest increase that the company has made each year.
+2|national|Construction spending was up 0.3% in the month, close to the forecast, with residential work slightly weaker than expected.
+2|company|Restaurant group signs a three-year lease for a flagship site in the city centre, with the outlet expected to open in the spring.
+2|local|Local radio station changes its weekday schedule to add an extra local news bulletin, with the same staff and no new hires.
+2|company|Clothing company's chief executive says the holiday season was solid, in line with its plan, and sees no need to change guidance.
+2|company|Biotech company signs a licensing deal worth $10 million upfront for an early-stage asset, and says the payment will be recognised next quarter.
+2|national|Retail sales excluding fuel rose 0.2% in the month, in line with consensus, and the reading was broadly unchanged on the previous month.
+2|company|Hardware retailer adds 25 new stores in the south-east, a rollout planned in its last annual report and expected to cost $40 million.
+2|local|Regional council reports that its bus ridership was up 3% last quarter, a modest gain that officials say reflects the new timetable.
+2|company|Cloud storage company updates its free plan, with the change taking effect next month and affecting a small share of users.
+2|company|Food processor's quarterly profit comes in $2 million below estimate, but the company says the gap is a timing issue and expects to catch up.
+2|national|Producer prices rose 0.1%, slightly below forecast, with energy prices flat and food costs little changed from last month.
+2|company|Beverage brand announces a limited-edition seasonal flavour, selling through its existing shelf space in supermarkets nationwide.
+2|company|Toy retailer's holiday trading update shows sales in line with plan, with management saying the mix was slightly tilted to online orders.
+2|local|Dairy farmers' co-op approves a small bonus payment for members, a routine annual payout worth about $800,000 in total.
+2|company|Gym chain signs a 10-year lease for a new site in the business district, and says the location will add around 4,000 members.
+2|national|Retail trade association says holiday spending by households was close to its forecast and sees no major change in consumer behaviour.
+2|company|Pet food maker reports that its premium range grew 6% in the quarter, a rate in line with its own forecasts.
+2|local|Town's historic opera house receives a $300,000 grant for seating and lighting upgrades, the first phase of a longer restoration plan.
+2|company|Apparel maker's supplier in one region reports a short delay in fabric deliveries, with the company saying it expects the gap to close within weeks.
+2|company|Specialty retailer confirms that a regional distribution centre will be moved to a new site, a relocation planned for next summer.
+2|national|Current account deficit narrowed to 2.1% of GDP, in line with the statistics office forecast, with services exports holding steady.
+2|company|Packaging firm reports a small rise in capacity utilisation and says it will hire 12 additional production staff at its main plant.
+2|local|Fish market in the port reopens after a two-week closure for repairs, with vendors back to their normal hours from Tuesday.
+2|company|Consumer lender reports a modest rise in delinquencies, still within its own target range, and says provisions are unchanged.
+2|company|Video game publisher says its winter release will ship next month, a date that was already announced in the summer.
+2|national|Retail payments data shows card spending rising 0.4%, close to expectations, with more people using contactless payments.
+2|company|Hair care brand signs a sponsorship deal with a regional football club, a three-season agreement worth about $2 million.
+2|local|Sports club's annual fundraising dinner raised $90,000 for junior training, the highest total since it was founded.
+2|company|Architecture firm wins a design contract for a secondary school, a project worth $6 million to the firm over two years.
+2|national|Housing permits fell 1.2% in the month, a move that economists had expected after a strong previous report.
+2|company|Clothing chain's new loyalty programme signs up 400,000 members in its first month, the company said in a short press release.
+2|local|Retirement village operator announces a new care home in the suburb, due to open next autumn with 60 beds.
+2|company|Machine tool maker reports that orders from its European customers were slightly lower, but its Asian orders offset the decline.
+2|company|Regional bakery chain says its quarterly profit beat forecasts by a small margin, driven by lower wheat costs for the period.
+2|national|Factory gate prices edged up 0.2%, a small rise that matched consensus, and the statistics office noted no major changes in input costs.
+2|company|Electric bike maker reveals a new commuter model with a 60-mile range, pre-orders open next week through its website only.
+2|local|Regional water board confirms a small increase in charges for the next financial year, as agreed in its five-year plan.
+2|company|Hotel chain announces a refurbishment of 12 properties in the south, a routine upgrade cycle that is already in its budget.
+2|national|The number of new business registrations rose 1.5% last month, a modest gain that followed a seasonal dip in the previous period.
+2|company|Printing company wins a contract to produce school textbooks for a regional education authority, worth around $5 million over three years.
+2|company|Logistics firm's new warehouse in the north opens on schedule, adding 300 jobs, the company said on its website this morning.
+2|local|Local pharmacy network agrees a partnership with the county health service to deliver prescriptions to rural households once a week.
+2|company|Specialty food company launches organic crisps in three flavours, with a regional launch and no new capital requirement.

@@ -1,0 +1,145 @@
+1|personal|Our WhatsApp family group has reached 900 messages about one recipe for gingerbread, and nobody has agreed on the spices yet.
+1|local|The Riverside Cafe is hosting a quiz night on Thursday, with prizes for the best team name and a free slice of cake for the winners.
+1|personal|Anyone got a reliable way to get stains out of a white rug? The red wine incident happened at the Christmas party and I'm not proud.
+1|global|Bird flock forms an enormous spiral over the river in Madrid, and the video becomes a favourite for weather bloggers this week.
+1|local|Town announces that its annual carol concert will move indoors to the leisure centre this year because of the forecast of sleet.
+1|personal|Spent the morning making bread for the first time and it came out flat as a pancake. Still ate two slices with butter.
+1|global|Pop choir from Lisbon posts a cover of a classic song that gets shared by two celebrities within a day, and the members are thrilled.
+1|personal|My husband has joined a running club and now texts me his splits from every Saturday. I'm not sure whether to be supportive or worried.
+1|local|The volunteer fire service's pancake breakfast raised enough money to buy new hoses, and the chief thanked everyone who came out in the snow.
+1|global|A sheepdog trial in the Scottish Borders sees a young dog win on its first outing, delighting the crowd and the farmer who trained it.
+1|personal|Lost my reading glasses for the fourth time this month. They were on my head the whole time, of course.
+1|local|Public skating rink on the town green opens early this year, with free skate hire for anyone who brings a donation of canned food.
+1|global|Actor shares a childhood photo on social media and asks fans to guess what he was building in the sandpit, and the comments are hilarious.
+1|personal|I keep meaning to call my old university friends but every time I think about it, the evening disappears into the sofa and the telly.
+1|local|Local primary school wins a national award for its vegetable garden, and pupils will get to meet the chef who judged the entries.
+1|global|Ice skating champion announces she will coach children in her home town, saying she wants to give back to the rink where she started.
+1|personal|My dog has decided that the bathroom mat is his bed now. I've stopped fighting it and just bought a second mat.
+1|local|The old train station clock is being repaired after 40 years, and the restorers are asking residents to donate photos of the building.
+1|global|Documentary about a remote island's postal service becomes a surprise hit at the film festival in Toronto.
+1|personal|Trying out a new hobby: pottery. My first bowl looks more like a potato with ambitions, but my teacher says the potato has potential.
+1|local|Parents' association organises a sponsored walk to raise money for new books in the library, with routes ranging from two to ten miles.
+1|global|Cook in Mexico City goes viral for a salsa recipe that uses a secret ingredient, and two million people have now tried making it at home.
+1|personal|Our group chat decided on a board game night every month. Last time we played for six hours and I lost to my nine-year-old twice.
+1|local|A new mural of local heroes goes up on the side of the old cinema, painted over three weekends by students from the art college.
+1|global|Mountain rescue team in the Pyrenees says it rescued a family of five after they followed a wrong trail in heavy mist.
+1|personal|Got a surprise call from my old school teacher who saw my name in the local paper. Made my whole week.
+1|local|Seaside town launches a new winter walking trail with signs in three languages and benches every half mile for tired walkers.
+1|global|Rock band's farewell tour sells out in minutes in Berlin, and the singer says the crowd sounded like a choir from the first song.
+1|personal|My attempt at a three-course Christmas dinner ended with a smoke alarm, a dog in a tiny jumper, and a takeaway pizza. Ten out of ten fun.
+2|company|Software company's quarterly subscription revenue rose 11%, slightly ahead of the consensus estimate, and it confirms its guidance for the year.
+2|local|The parish council has agreed to repaint the village hall and install a new heating system, a $35,000 project funded from reserves.
+2|company|Bottled water brand says its new recyclable label has been adopted by four of its top ten retail partners, with rollout continuing through spring.
+2|national|Consumer price index rose 0.2% in the month, close to the forecast of 0.2%, and food prices were little changed from the previous month.
+2|company|Regional chocolatier launches a range of vegan truffles in three stores, with a limited run before the Valentine's season.
+2|company|Engineering consultancy hires a former council officer as its new director of planning, a move that has no effect on its forecasts.
+2|local|Market town's independent bookshop reports sales up 4% in the holidays, thanks in part to a new children's reading club.
+2|company|Small medical clinic chain agrees to a $4 million sale of its laboratory services arm to a regional rival, the company said Tuesday.
+2|national|Retail inventories were little changed in the month, and wholesalers reported stable margins, in line with the forecast.
+2|company|Electric car charging company opens its 200th station in the north, a milestone that the firm said was already in its expansion plan.
+2|company|Clothing brand's flagship store in the capital reports strong early footfall, but the company says it is too early to draw conclusions about sales.
+2|local|County farm show reports record attendance of 18,000 for its autumn event, with prize pigs and a new cheese competition.
+2|company|Packaging group's chief operating officer announces he will retire next summer after 22 years, with a successor to be named later.
+2|national|Retail car registrations fell 1.5% in the month, a modest dip that dealers had been expecting after a strong previous quarter.
+2|company|Small-cap furniture maker reports a 3% rise in orders from hotel clients, and says its order book is stable heading into the new year.
+2|company|Gardening supplies retailer extends its opening hours on weekends for the spring rush, with no change to its full-year plan.
+2|local|Local ferry operator confirms that its winter timetable will drop one sailing on weekday mornings, a change affecting about 200 commuters.
+2|company|Restaurant chain launches a holiday meal bundle in its UK stores, priced at $25 for a family of four, and says it expects a modest sales boost.
+2|national|Export orders for manufactured goods were slightly lower, matching the forecast and showing no sign of a broader slowdown.
+2|company|Regional phone operator reports a small increase in customer churn, in line with its usual seasonal pattern, and keeps its subscriber target.
+2|company|Specialty coffee roaster wins a $1.5 million loan from a local credit union to open a second roasting site next year.
+2|local|Hospital car park charges will rise by 50 cents an hour from January, the trust said in a letter to staff and patients this week.
+3|company|Pharmaceutical group misses third-quarter profit forecasts by 14% after a delayed drug approval, and shares fall 8% in early trading.
+3|national|Unemployment rate rises to 4.6% from 4.3%, a bigger jump than economists expected, prompting calls for the central bank to slow its rate plans.
+3|company|Car parts maker announces a $2.5 billion acquisition of a rival supplier, a deal that analysts say will face a long antitrust review.
+3|company|Retail chain cuts its full-year profit forecast after a weak holiday season, and its shares drop 11% in the afternoon.
+3|national|Government announces a new 10% levy on large online marketplaces, effective next year, and the sector reports it will pass costs to sellers.
+3|company|Telecom group discloses a cyber incident affecting 300,000 customer accounts, and expects remediation costs of about $60 million.
+3|national|Housing starts rise sharply to 1.52 million, well above the 1.35 million forecast, and builders say demand is returning.
+3|company|Medical device company recalls one line of insulin pumps after reports of faulty batteries, and says it will take a $90 million charge.
+3|company|Airline CEO steps down suddenly after an internal probe, and the board names its chief financial officer as interim head.
+3|national|Central bank holds its policy rate steady but signals two cuts next year, a message that markets had mostly anticipated.
+3|company|Mid-sized bank agrees to be bought by a regional competitor for $4 billion, and the deal is expected to close in the second half.
+3|company|Food producer's plant in the midwest is shut down after a salmonella outbreak, with the company promising to cover all recall costs.
+3|national|Industrial output falls 1.8% in the month, a sharper drop than expected, though economists say the figure may be revised.
+3|company|Chipmaker raises its revenue outlook after a surprise surge in demand for data centre processors, and shares jump 9% in pre-market trading.
+3|local|Regional hospital group announces the closure of its maternity ward and plans to shift services to a larger site two counties away.
+3|company|Streaming company loses a major sports rights deal to a rival, and the stock slides 6% as analysts cut their price targets.
+3|national|Government raises the minimum wage by 8%, a larger rise than many business groups had expected, with the change taking effect next spring.
+3|company|Mining company confirms a labour strike at its largest copper site, halting production for an estimated three weeks.
+3|company|Insurance company's chief actuary resigns, and the firm says it will review its reserving assumptions before the year-end results.
+3|national|Trade deficit widens to $11 billion, well above forecasts, as imports of consumer electronics surge ahead of new duties.
+3|company|Software giant announces a $3 billion buyback alongside a surprise dividend increase, and shares rise 4% in extended trading.
+3|company|Department store group sells its flagship property in the capital for $1.2 billion, a sale that will fund a debt repayment.
+3|national|Services sector contracts for the first time in six months, a surprise that surprised economists and raised concern about the trend.
+3|company|Pharmacy chain's chief executive is replaced after a board review of store closures, and the stock ends the day down 5%.
+4|company|Global shipping conglomerate misses earnings and suspends its dividend after rates collapse, sending a wave of selling through the transport sector.
+4|national|Central bank surprises markets with a 75 basis point rate hike, the largest in a generation, and signals more tightening to come.
+4|global|New tariffs on steel and aluminium from three major trading partners threaten supply chains, and commodity futures jump on the news.
+4|company|Megacap tech company faces a broad antitrust lawsuit in three jurisdictions, and its shares lose $200 billion in market value in two sessions.
+4|national|Regional bank run hits three mid-sized lenders, prompting emergency liquidity support from the central bank and a sharp fall in bank stocks.
+4|global|Oil output cut by a major producer coalition shocks fuel markets, pushing crude to its highest level since the start of the year.
+4|company|Automaker's $40 billion merger with a battery maker is called off after regulators block the deal, and both companies' shares fall sharply.
+4|national|Sanctions on a major energy exporter's central bank freeze billions in reserves, and the currency drops 15% against the dollar.
+4|global|Global food prices surge after drought in three grain-producing regions, with wheat and corn futures hitting multi-year highs.
+4|company|Index-heavy conglomerate announces a $30 billion writedown after a failed acquisition, and analysts expect knock-on effects across the index.
+4|national|National bank's deposit outflows exceed $25 billion in a week, forcing the regulator to restrict withdrawals and close two branches.
+4|global|Sovereign rating agencies downgrade several large economies after a fresh round of fiscal surprises, and borrowing costs rise across the bloc.
+4|company|Major airline grounds half its fleet after a safety directive, and oil price swings intensify as traders reassess travel demand.
+4|national|Government announces a surprise bank bailout package worth $50 billion, and bond yields spike as investors weigh the scale of the rescue.
+4|global|Sanctions on a key metals exporter tighten global supply, and copper and nickel prices post their biggest weekly gain in a decade.
+4|company|Pharmaceutical giant faces a $12 billion liability after a court ruling, with the stock falling 18% and index funds seeing outflows.
+4|national|Central bank cuts interest rates by 50 basis points in an unscheduled move, citing a collapse in lending confidence.
+4|global|Shipping disruption in a key strait drives freight rates to record highs and pushes energy stocks sharply higher worldwide.
+4|company|Chip conglomerate's factory fire destroys a major production site, and analysts estimate the industry will be short of memory chips for a year.
+4|national|Currency peg breaks after a surprise devaluation, and the central bank loses hundreds of billions in reserves in a single day.
+4|global|Multi-country trade dispute escalates as three economies impose export bans on fertilisers, and farm commodity prices spike.
+5|global|Major clearing house suspends operations for two days after a cascade of margin calls, and global equities fall more than 10% in a single session.
+5|national|Government announces a full deposit freeze across all banks, and queues form at cash machines as the currency loses half its value overnight.
+5|global|Coordinated central bank emergency action fails to calm markets as interbank lending freezes, and stock indices drop by a fifth in a week.
+5|national|Sovereign default: the government fails to pay its foreign bondholders, and the country enters a formal restructuring with the IMF.
+5|global|Official recession declared across the world's major economies simultaneously, with unemployment rising at the fastest rate on record.
+5|national|Banking system collapses as three of the country's largest lenders are taken into state control in a single weekend.
+5|global|Pandemic declared as a fast-spreading virus shuts borders across continents, and global trade halts while stock exchanges close for weeks.
+5|national|Capital controls are imposed overnight, and the national currency falls 60% as foreign investors rush for the exits.
+5|global|Military conflict between two nuclear powers closes major shipping lanes, oil tops $200 a barrel and global markets lose trillions in value.
+5|national|Bank runs spread from one regional lender to the entire banking sector, and the central bank suspends all withdrawals for ten days.
+5|global|Global stock market loses $20 trillion in a week as a systemic failure in the credit market spreads to every major exchange.
+5|national|Government declares a national financial emergency, nationalises its largest bank and suspends trading on its stock market indefinitely.
+5|global|Synchronised sovereign defaults across three large economies trigger a worldwide credit freeze and emergency rescue talks at the IMF.
+5|national|Country's payment system goes offline nationwide after a cyberattack, and the central bank warns that the financial system is effectively paralysed.
+2|company|Kitchen appliance maker reports a modest 2% fall in shipments, in line with its own guidance, and says new product sales offset the drop.
+2|local|Regional council confirms that the recycling centre will open an extra afternoon on Saturdays from January, at no extra cost to residents.
+2|company|Hair salon chain buys a three-store competitor in the south for $3 million, a small deal that adds about 40 staff.
+2|national|Business confidence held steady this month, close to the forecast and within its normal range, the survey agency said.
+2|company|Bakery chain says it will begin selling its sourdough in supermarkets in two regions, a trial that the firm expects to last six months.
+2|company|Accounting firm names three new partners in its London office, a routine promotion round announced on its website.
+2|local|Town's allotment society reports a waiting list of 90 people, and the council will consider a small expansion of plots next spring.
+2|company|Outdoor clothing brand posts a small rise in quarterly profit, slightly ahead of its own forecast, and confirms its annual outlook.
+2|national|Pending home sales edged up 0.2%, close to expectations, with buyers returning slightly after a quiet autumn.
+2|company|Online pharmacy adds a same-day delivery option in two cities, a service that is already running in three others.
+2|local|Harbour ferry company adds a Sunday sailing for the holiday season, a change that its managers say was requested by local businesses.
+2|company|Cosmetics retailer sells its distribution warehouse for $8 million and leases it back, a move that leaves operations unchanged.
+3|company|Drugmaker recalls a batch of its popular allergy tablets after packaging errors, and takes a $45 million charge against fourth-quarter earnings.
+3|national|Retail sales fall 1.1% in the month, a sharper drop than the 0.4% forecast, with clothing and electronics leading the decline.
+3|company|Logistics company agrees a $1.8 billion takeover of a rival freight firm, and analysts say the price is full but the deal makes sense.
+3|company|Engineering group reports a surprise order cancellation from a large customer, and cuts its outlook for the second half of the year.
+3|national|Government postpones a planned tax cut for two years, a decision that business groups say will weigh on investment.
+3|company|Consumer electronics brand says its chief designer will leave to found a start-up, and the stock dips 3% on the news.
+3|national|Central bank raises its rate by 25bp as expected, and the statement is seen as neutral on the outlook for the next meeting.
+3|company|Cruise operator warns of weaker bookings for next year, and the stock drops 7% after a downgrade from a major broker.
+4|company|Retail conglomerate announces a $25 billion restructuring that includes closing 300 stores, and its shares tumble 14% in New York.
+4|national|Government freezes all new foreign investment in its energy sector after a dispute with a major partner, and the currency weakens sharply.
+4|global|Surprise export restrictions on rare earths from a top producer push the price of key industrial metals up by a third in a fortnight.
+4|company|Insurance giant reports $18 billion of losses from a single natural disaster, and its rivals sell off on fears of wider exposure.
+4|national|Central bank announces an emergency lending facility for struggling mid-sized banks, and bank shares rally before falling back the next day.
+4|global|Broad sanctions on a major economy's banking system take effect, and cross-border payments are suspended for two of its largest lenders.
+5|global|Multiple large banks fail in the same week across three continents, and emergency central bank action is needed to prevent a global crash.
+5|national|Recession officially declared as the economy contracts for a fourth straight quarter and unemployment passes 15%.
+5|global|Global stock indices fall more than 10% in a single session as markets halt and a financial crisis spreads to every region.
+5|national|Government takes control of the country's three largest banks overnight, and the central bank says the system is under severe stress.
+5|global|Sovereign debt crisis spreads from one country to several, with credit markets frozen and emergency IMF talks under way.
+5|national|Bank withdrawals are frozen for a week as the country's financial system faces a collapse of confidence, officials confirm.
+5|global|A war between major powers shuts key shipping routes, sending oil past $180 and wiping out trillions of dollars in global equity value.
+5|national|National currency collapses after the government defaults on domestic debt, and the central bank imposes emergency capital controls.
+5|global|Pandemic-scale outbreak forces nationwide lockdowns across multiple continents, and global markets suspend trading for several days.
